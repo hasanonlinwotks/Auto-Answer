@@ -12,6 +12,19 @@
     "selectedAnswer": "केवल कार"
   },
   {
+    "questionNo": "A2",
+    "questionText": "किस साइन पर \"इस तरफ पार्किंग करें\" लिखा है?",
+    "questionImage": "",
+    "options": [
+      { "slno": "1", "text": "", "selected": false },
+      { "slno": "2", "text": "", "selected": false },
+      { "slno": "3", "text": "", "selected": false },
+      { "slno": "4", "text": "", "selected": true }
+    ],
+    "selectedSlno": "4",
+    "selectedAnswer": ""
+  },
+  {
     "questionNo": "A3",
     "questionText": "यह चिह्न दर्शाता है",
     "questionImage": "data:image/png;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/...",
