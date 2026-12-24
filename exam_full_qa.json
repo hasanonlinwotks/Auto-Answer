@@ -1,0 +1,362 @@
+[
+  {
+    "questionNo": "1",
+    "questionText": "यदि आपके पास कार चलाने का लाइसेंस है तो क्या आप गाड़ी चला सकते हैं?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "मोटरसाइकिल और कार",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "केवल कार",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "भारी वाहनों के अलावा",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "केवल कार",
+    "savedAt": "2026-12-24T09:24:05.618Z"
+  },
+  {
+    "questionNo": "2",
+    "questionText": "किस साइन पर \"इस तरफ पार्किंग करें\" लिखा है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "4",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-24T09:24:23.521Z"
+  },
+  {
+    "questionNo": "3",
+    "questionText": "यह चिह्न दर्शाता है",
+    "questionImage": "data:image/png;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCABLAFMDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0CiiigAqOaaKBN80ixr6scVh6v4hEDtb2eGfoZM5APt6mubY3F9c7iJJpW9Bk/wD6q56leMdFqz0KGAlUXNN2R2EniHTUJHnliP7qN/PFNHiLTSATKw9ihrm/7C1ERmRoNiBdxLOBgfnmqNrDJdTywWq+bJEcOqtnHvWTr1V9k6VhMJtz/ijvLXVLK7YLBcIzHop4J/A1crzeWGWFtssboT2YEZrU03xBc2ZCTkzRdMMfmH0NVDFK9pqxnVy1pc1J3O0oqK3njuYVlhYMjdCKlrrPLaadmFFFFAgrD8S6k1rCtvCcPKPmYfwj/wCvW5XAard/bNQlnB+VjhfoOBWFefJA7sBRVWrd7Ibp1hNqVx5UXy45Z26AV3FlYwWMIigQDjlu7H1NVdAsxaaZGT9+Ub2P16D8q06KFJQjfqGNxLqzcVsirqkAudLu4CVHmQuuXOAMg9T6V5fot7HoXibfO58qJ3jYxHcCORx6jNdf8QtQ+zaMlqrEPcvg4/ujk/rivPtPszdS7jkRryT6+1aTkoq7OejSdSXKkei69rFrPbJHamOfzFz5g52g+lc3RDEWZIokyTwqgV2WlaDBbW5+1Iks0gw2RkKPQf4159pYidz3OengaSi9WYnh3UjZ3gikP7mYgH2PY12led31sbS8mgPOxsD6dq7bRbprzS4ZXGHxtb6jiujDTesH0OLMaS0rR6l6iiius8oK81PU449K9Krzu8ha3upI2GCjEfrXJib6M9fK2rzXp+p31rgWkIHTYuPyqaqekzi40y3kX+4AfqOD/KmavqkemW+5vmlfiNPU/wCFdPMlHm6HmunKVRwS1uYHjTT9PuGilleQ3fQKHONv07fhXPJGkUYRQAF6VPc3Et1O08zFnY5Oe1W7TSbi6WLZ+7M7ERuRkKByW/wFedKUq87LY9unCng6V5bmh4bNpbXyRTkm9nyY49udigZyfQnn8q62vNdU0W78NarZ6nLcfa4jOCXwVORzgjn379q9HikWWJJIzuRwGU+oNehCKhHlR4laq6s3NnG+J1C6w5HVlUn8q2fCX/ILk/67H+S1ga7cC51Wdhgqp2Ajvjiuj8LwmLSAxP8ArHLj+X9K5KLvWk0etivdwcU/I2KKKK7jxArlPFViyXC3ijckg2v/ALJA4/T+VdXUc8MdxC8Uq7kcYIrOpBTjys3w9Z0aimcfo2tnTY5InjMkZ+ZcHoazr68lvp2mnbJboOyj0FW9Y0mXTZM/egYna3p7H0qlbTfZ7mOUorlG3BW6GvOm5q0JPRH0FONKV61NXbOi0PQBsFzfIQ3VIz29zWn/AGPC5PnXF1Km/eiGXaE5yMbcdKrQ+J7F0BkEkbdxtzj8akbxJpo6SOfoh/rXdCVKEbJni1qeJqyvOLJtW0Wz1gRC8EjCIkgK5UHPrUOsX0ek6ctvAdsmwJEM5KjpnJ9Kz73xSSpWyh2ns8n+H/16wCZ764GWeeVz3OSazqYhbQ3N8PgJX5quiHWdtJfXiQR/eY8nrgdya9AgiSCFIoxhEAUCs/RNJXTYSz4ad/vMOw9K1K0oUuRa7mONxPtp2WyCiiitzhCiiigBrosiFHUMrDBB6GsG+8LW8xLW0hhJOdhGV/D0/WugoqZQjLdGlOrOm7wZxMvhzUkYqsSyj+8rjH64pq+HtT3AfZgoz13rx+tdxRWDwsDtWZVrdDlbfwpM2DcXCIfRAW/nit+w0620+Pbbx4J4Lnlj+NW6K1hShDZHNVxNWrpJ6BRRRWhzhRRRQB//2VIAB/C4BwAABQVMiA72bK0Z",
+    "options": [
+      {
+        "slno": "1",
+        "text": "छात्रों को प्रतिबंधित किया गया",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पैदल यात्रियों को अनुमति है",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "पैदल यात्रियों का प्रवेश वर्जित है।",
+        "selected": true
+      },
+      {
+        "slno": "4",
+        "text": "पार्किंग निषिद्ध है",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "पैदल यात्रियों का प्रवेश वर्जित है।",
+    "savedAt": "2026-12-24T09:24:43.481Z"
+  },
+  {
+    "questionNo": "4",
+    "questionText": "यह चिह्न दर्शाता है",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "बांए मुड़िए",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "दांए मुड़िए",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "वाई-इंटर सेक्शन",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "वाई-इंटर सेक्शन",
+    "savedAt": "2026-12-24T09:24:56.489Z"
+  },
+  {
+    "questionNo": "5",
+    "questionText": "लंबी यात्रा से पहले जांच करने योग्य बातें",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "ईंधन, तेल, ब्रेक फ्लूइड, शीतलक, टायर की स्थिति",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "स्पेयर व्हील, औजार, सभी ड्राइव बेल्टों का तनाव",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "ऊपर के सभी",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "ऊपर के सभी",
+    "savedAt": "2026-12-24T09:25:07.665Z"
+  },
+  {
+    "questionNo": "6",
+    "questionText": "अन्य वाहनों के बहुत करीब न चलने का सबसे अच्छा कारण क्या है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "निकास धुएं से बचने के लिए",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पहियों से निकलने वाले धूल के कणों से बचने के लिए",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "आगे की यातायात स्थितियों को बेहतर ढंग से देखने के लिए और सामने वाले वाहन के अचानक रुकने की स्थिति में उससे टकराने से बचने के लिए।",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "आगे की यातायात स्थितियों को बेहतर ढंग से देखने के लिए और सामने वाले वाहन के अचानक रुकने की स्थिति में उससे टकराने से बचने के लिए।",
+    "savedAt": "2026-12-24T09:25:23.537Z"
+  },
+  {
+    "questionNo": "7",
+    "questionText": "वाहन पार्क करते समय, आपको चाहिए कि",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "वाहन को इस प्रकार पार्क करें कि वह अन्य सड़क उपयोगकर्ताओं के लिए बाधा या असुविधा उत्पन्न न करे।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "फुटपाथ के समानांतर",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "फुटपाथ के समकोण पर",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "वाहन को इस प्रकार पार्क करें कि वह अन्य सड़क उपयोगकर्ताओं के लिए बाधा या असुविधा उत्पन्न न करे।",
+    "savedAt": "2026-12-24T09:25:33.626Z"
+  },
+  {
+    "questionNo": "8",
+    "questionText": "सार्वजनिक स्थान पर अपंजीकृत वाहन का उपयोग करना",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "गैरकानूनी",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "कानूनी",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "यदि अत्यावश्यकता हो तो कानूनी सहायता ली जा सकती है।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "गैरकानूनी",
+    "savedAt": "2026-12-24T09:25:45.961Z"
+  },
+  {
+    "questionNo": "9",
+    "questionText": "निम्नलिखित में से कौन सा प्रत्येक वाहन के लिए कानूनी आवश्यकता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "प्राथमिक चिकित्सा बॉक्स",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "अतिरिक्त व्हील",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "ऑडियो सिस्टम",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "प्राथमिक चिकित्सा बॉक्स",
+    "savedAt": "2026-12-24T09:25:57.505Z"
+  },
+  {
+    "questionNo": "10",
+    "questionText": "कोहरे वाली लैंप का उपयोग किया जाता है",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "रात के दौरान।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "जब कोहरा हो।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "जब सामने वाला वाहन मंद प्रकाश का उपयोग नहीं कर रहा हो",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "जब कोहरा हो।",
+    "savedAt": "2026-12-24T09:26:09.593Z"
+  },
+  {
+    "questionNo": "11",
+    "questionText": "चौराहे पर पीली बत्ती जलने पर, सामने से आ रहे वाहन के चालक को चाहिए कि…",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "सुरक्षा सुनिश्चित करें और गाड़ी लेकर चले जाएं।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "रुकने के लिए गति धीमी करें",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "हॉर्न बजाओ और आगे बढ़ो",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "रुकने के लिए गति धीमी करें",
+    "savedAt": "2026-12-24T09:26:27.249Z"
+  },
+  {
+    "questionNo": "13",
+    "questionText": "निजी वाहनों में ले जाने की अनुमति प्राप्त यात्रियों की संख्या दर्ज की जाती है...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पंजीयन प्रमाणपत्र",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "कर टोकन",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "आज्ञा देना",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "पंजीयन प्रमाणपत्र",
+    "savedAt": "2026-12-24T09:26:49.897Z"
+  },
+  {
+    "questionNo": "12",
+    "questionText": "जब स्कूल बसें विद्यार्थियों को लेने या छोड़ने के लिए रुकती हैं...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "हॉर्न बजाओ और आगे बढ़ो",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "धीरे और सावधानी से आगे बढ़ें क्योंकि छात्रों के अचानक सड़क पार करने की संभावना है।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "किसी विशेष देखभाल की आवश्यकता नहीं है",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "धीरे और सावधानी से आगे बढ़ें क्योंकि छात्रों के अचानक सड़क पार करने की संभावना है।",
+    "savedAt": "2026-12-24T09:27:02.658Z"
+  },
+  {
+    "questionNo": "15",
+    "questionText": "गोल चक्कर पर",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "प्रवेश करने वाले यातायात को प्राथमिकता प्राप्त है।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "मौजूदा यातायात को मार्ग का अधिकार है",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "गोलचक्कर पर यातायात को प्राथमिकता दी जाती है।",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "गोलचक्कर पर यातायात को प्राथमिकता दी जाती है।",
+    "savedAt": "2026-12-24T09:27:16.826Z"
+  }
+]
