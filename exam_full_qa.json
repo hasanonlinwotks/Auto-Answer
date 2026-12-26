@@ -1,329 +1,3007 @@
 [
   {
-    "questionNo": "A1",
+    "questionNo": "1",
     "questionText": "यदि आपके पास कार चलाने का लाइसेंस है तो क्या आप गाड़ी चला सकते हैं?",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "मोटरसाइकिल और कार", "selected": false },
-      { "slno": "2", "text": "केवल कार", "selected": true },
-      { "slno": "3", "text": "भारी वाहनों के अलावा", "selected": false }
+      {
+        "slno": "1",
+        "text": "मोटरसाइकिल और कार",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "केवल कार",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "भारी वाहनों के अलावा",
+        "selected": false
+      }
     ],
     "selectedSlno": "2",
-    "selectedAnswer": "केवल कार"
+    "selectedAnswer": "केवल कार",
+    "savedAt": "2026-12-24T09:24:05.618Z"
   },
   {
-    "questionNo": "A2",
+    "questionNo": "1",
+    "questionText": "यह चिन्ह दर्शाता है…",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पेट्रोल पंप",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पार्किंग स्थल - ऑटो रिक्शा",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "ऑटो रिक्शा पार्किंग प्रतिबंधित है",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "पार्किंग स्थल - ऑटो रिक्शा",
+    "savedAt": "2026-12-25T14:32:20.369Z"
+  },
+  {
+    "questionNo": "1",
+    "questionText": "निम्नलिखित चिह्न दर्शाता है...",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "अस्पताल",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "विश्राम स्थल",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "प्राथमिक चिकित्सा केंद्र",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "पेट्रोल पंप",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "विश्राम स्थल",
+    "savedAt": "2026-12-25T14:28:00.896Z"
+  },
+  {
+    "questionNo": "1",
+    "questionText": "एक्सप्रेसवे पर सड़क के किनारे का उपयोग इसके लिए किया जाता है",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "आपातकालीन स्थिति में रुकना",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "थक जाने पर आराम करना",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "पार्किंग",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "आपातकालीन स्थिति में रुकना",
+    "savedAt": "2026-12-25T14:41:28.233Z"
+  },
+  {
+    "questionNo": "1",
+    "questionText": "निम्नलिखित चिह्न दर्शाता है...",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "प्राथमिक चिकित्सा केंद्र",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "विश्राम स्थल",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "अस्पताल",
+        "selected": true
+      },
+      {
+        "slno": "4",
+        "text": "पेट्रोल पंप",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "अस्पताल",
+    "savedAt": "2026-12-25T14:54:07.013Z"
+  },
+  {
+    "questionNo": "1",
+    "questionText": "यह चिन्ह दर्शाता है…",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पार्किंग स्थल - स्कूटर और मोटरसाइकिल",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "स्कूटर और मोटरसाइकिल प्रतिबंधित हैं।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "स्कूटर और मोटरसाइकिल की मरम्मत",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "पार्किंग स्थल - स्कूटर और मोटरसाइकिल",
+    "savedAt": "2026-12-25T15:15:56.589Z"
+  },
+  {
+    "questionNo": "1",
+    "questionText": "आपको अपने ड्राइविंग लाइसेंस पर बदले हुए पते की सूचना आर.टी.ओ. को देनी होगी।",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "10 दिन",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "14 दिन",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "30 दिन",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "30 दिन",
+    "savedAt": "2026-12-26T03:37:19.536Z"
+  },
+  {
+    "questionNo": "2",
     "questionText": "किस साइन पर \"इस तरफ पार्किंग करें\" लिखा है?",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "", "selected": false },
-      { "slno": "2", "text": "", "selected": false },
-      { "slno": "3", "text": "", "selected": false },
-      { "slno": "4", "text": "", "selected": true }
+      {
+        "slno": "1",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": true
+      }
     ],
     "selectedSlno": "4",
-    "selectedAnswer": ""
+    "selectedAnswer": "",
+    "savedAt": "2026-12-24T09:24:23.521Z"
   },
   {
-    "questionNo": "A3",
-    "questionText": "यह चिह्न दर्शाता है",
-    "questionImage": "data:image/png;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/...",
-    "options": [
-      { "slno": "1", "text": "छात्रों को प्रतिबंधित किया गया", "selected": false },
-      { "slno": "2", "text": "पैदल यात्रियों को अनुमति है", "selected": false },
-      { "slno": "3", "text": "पैदल यात्रियों का प्रवेश वर्जित है।", "selected": true },
-      { "slno": "4", "text": "पार्किंग निषिद्ध है", "selected": false }
-    ],
-    "selectedSlno": "3",
-    "selectedAnswer": "पैदल यात्रियों का प्रवेश वर्जित है।"
-  },
-  {
-    "questionNo": "A4",
-    "questionText": "यह चिह्न दर्शाता है",
-    "questionImage": "data:image/png;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/...",
-    "options": [
-      { "slno": "1", "text": "बांए मुड़िए", "selected": false },
-      { "slno": "2", "text": "दांए मुड़िए", "selected": false },
-      { "slno": "3", "text": "वाई-इंटर सेक्शन", "selected": true }
-    ],
-    "selectedSlno": "3",
-    "selectedAnswer": "वाई-इंटर सेक्शन"
-  },
-  {
-    "questionNo": "A5",
-    "questionText": "लंबी यात्रा से पहले जांच करने योग्य बातें",
-    "questionImage": "",
-    "options": [
-      { "slno": "1", "text": "ईंधन, तेल, ब्रेक फ्लूइड, शीतलक, टायर की स्थिति", "selected": false },
-      { "slno": "2", "text": "स्पेयर व्हील, औजार, सभी ड्राइव बेल्टों का तनाव", "selected": false },
-      { "slno": "3", "text": "ऊपर के सभी", "selected": true }
-    ],
-    "selectedSlno": "3",
-    "selectedAnswer": "ऊपर के सभी"
-  },
-  {
-    "questionNo": "A6",
-    "questionText": "अन्य वाहनों के बहुत करीब न चलने का सबसे अच्छा कारण क्या है?",
-    "questionImage": "",
-    "options": [
-      { "slno": "1", "text": "निकास धुएं से बचने के लिए", "selected": false },
-      { "slno": "2", "text": "पहियों से निकलने वाले धूल के कणों से बचने के लिए", "selected": false },
-      { "slno": "3", "text": "आगे की यातायात स्थितियों को बेहतर ढंग से देखने के लिए और सामने वाले वाहन के अचानक रुकने की स्थिति में उससे टकराने से बचने के लिए।", "selected": true }
-    ],
-    "selectedSlno": "3",
-    "selectedAnswer": "आगे की यातायात स्थितियों को बेहतर ढंग से देखने के लिए और सामने वाले वाहन के अचानक रुकने की स्थिति में उससे टकराने से बचने के लिए।"
-  },
-  {
-    "questionNo": "A7",
-    "questionText": "वाहन पार्क करते समय, आपको चाहिए कि",
-    "questionImage": "",
-    "options": [
-      { "slno": "1", "text": "वाहन को इस प्रकार पार्क करें कि वह अन्य सड़क उपयोगकर्ताओं के लिए बाधा या असुविधा उत्पन्न न करे।", "selected": true },
-      { "slno": "2", "text": "फुटपाथ के समानांतर", "selected": false },
-      { "slno": "3", "text": "फुटपाथ के समकोण पर", "selected": false }
-    ],
-    "selectedSlno": "1",
-    "selectedAnswer": "वाहन को इस प्रकार पार्क करें कि वह अन्य सड़क उपयोगकर्ताओं के लिए बाधा या असुविधा उत्पन्न न करे।"
-  },
-  {
-    "questionNo": "A8",
-    "questionText": "सार्वजनिक स्थान पर अपंजीकृत वाहन का उपयोग करना",
-    "questionImage": "",
-    "options": [
-      { "slno": "1", "text": "गैरकानूनी", "selected": true },
-      { "slno": "2", "text": "कानूनी", "selected": false },
-      { "slno": "3", "text": "यदि अत्यावश्यकता हो तो कानूनी सहायता ली जा सकती है।", "selected": false }
-    ],
-    "selectedSlno": "1",
-    "selectedAnswer": "गैरकानूनी"
-  },
-  {
-    "questionNo": "A9",
-    "questionText": "निम्नलिखित में से कौन सा प्रत्येक वाहन के लिए कानूनी आवश्यकता है?",
-    "questionImage": "",
-    "options": [
-      { "slno": "1", "text": "प्राथमिक चिकित्सा बॉक्स", "selected": true },
-      { "slno": "2", "text": "अतिरिक्त व्हील", "selected": false },
-      { "slno": "3", "text": "ऑडियो सिस्टम", "selected": false }
-    ],
-    "selectedSlno": "1",
-    "selectedAnswer": "प्राथमिक चिकित्सा बॉक्स"
-  },
-  {
-    "questionNo": "A10",
-    "questionText": "कोहरे वाली लैंप का उपयोग किया जाता है",
-    "questionImage": "",
-    "options": [
-      { "slno": "1", "text": "रात के दौरान।", "selected": false },
-      { "slno": "2", "text": "जब कोहरा हो।", "selected": true },
-      { "slno": "3", "text": "जब सामने वाला वाहन मंद प्रकाश का उपयोग नहीं कर रहा हो", "selected": false }
-    ],
-    "selectedSlno": "2",
-    "selectedAnswer": "जब कोहरा हो।"
-  },
-  {
-    "questionNo": "A11",
-    "questionText": "चौराहे पर पीली बत्ती जलने पर, सामने से आ रहे वाहन के चालक को चाहिए कि…",
-    "questionImage": "",
-    "options": [
-      { "slno": "1", "text": "सुरक्षा सुनिश्चित करें और गाड़ी लेकर चले जाएं।", "selected": false },
-      { "slno": "2", "text": "रुकने के लिए गति धीमी करें", "selected": true },
-      { "slno": "3", "text": "हॉर्न बजाओ और आगे बढ़ो", "selected": false }
-    ],
-    "selectedSlno": "2",
-    "selectedAnswer": "रुकने के लिए गति धीमी करें"
-  },
-  {
-    "questionNo": "A12",
-    "questionText": "जब स्कूल बसें विद्यार्थियों को लेने या छोड़ने के लिए रुकती हैं...",
-    "questionImage": "",
-    "options": [
-      { "slno": "1", "text": "हॉर्न बजाओ और आगे बढ़ो", "selected": false },
-      { "slno": "2", "text": "धीरे और सावधानी से आगे बढ़ें क्योंकि छात्रों के अचानक सड़क पार करने की संभावना है।", "selected": true },
-      { "slno": "3", "text": "किसी विशेष देखभाल की आवश्यकता नहीं है", "selected": false }
-    ],
-    "selectedSlno": "2",
-    "selectedAnswer": "धीरे और सावधानी से आगे बढ़ें क्योंकि छात्रों के अचानक सड़क पार करने की संभावना है।"
-  },
-  {
-    "questionNo": "A13",
-    "questionText": "निजी वाहनों में ले जाने की अनुमति प्राप्त यात्रियों की संख्या दर्ज की जाती है...",
-    "questionImage": "",
-    "options": [
-      { "slno": "1", "text": "पंजीयन प्रमाणपत्र", "selected": true },
-      { "slno": "2", "text": "कर टोकन", "selected": false },
-      { "slno": "3", "text": "आज्ञा देना", "selected": false }
-    ],
-    "selectedSlno": "1",
-    "selectedAnswer": "पंजीयन प्रमाणपत्र"
-  },
-  {
-    "questionNo": "A15",
-    "questionText": "गोल चक्कर पर",
-    "questionImage": "",
-    "options": [
-      { "slno": "1", "text": "प्रवेश करने वाले यातायात को प्राथमिकता प्राप्त है।", "selected": false },
-      { "slno": "2", "text": "मौजूदा यातायात को मार्ग का अधिकार है", "selected": false },
-      { "slno": "3", "text": "गोलचक्कर पर यातायात को प्राथमिकता दी जाती है।", "selected": true }
-    ],
-    "selectedSlno": "3",
-    "selectedAnswer": "गोलचक्कर पर यातायात को प्राथमिकता दी जाती है।"
-  },
-  {
-    "questionNo": "B1",
-    "questionText": "यह चिन्ह दर्शाता है…",
-    "questionImage": "data:image/png;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/...",
-    "options": [
-      { "slno": "1", "text": "पेट्रोल पंप", "selected": false },
-      { "slno": "2", "text": "पार्किंग स्थल - ऑटो रिक्शा", "selected": true },
-      { "slno": "3", "text": "ऑटो रिक्शा पार्किंग प्रतिबंधित है", "selected": false }
-    ],
-    "selectedSlno": "2",
-    "selectedAnswer": "पार्किंग स्थल - ऑटो रिक्शा"
-  },
-  {
-    "questionNo": "B2",
+    "questionNo": "2",
     "questionText": "मोटरसाइकिल और कार के पंजीकरण की वैधता क्या है?",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "10 वर्ष", "selected": false },
-      { "slno": "2", "text": "15 साल", "selected": true },
-      { "slno": "3", "text": "20 साल", "selected": false }
+      {
+        "slno": "1",
+        "text": "10 वर्ष",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "15 साल",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "20 साल",
+        "selected": false
+      }
     ],
     "selectedSlno": "2",
-    "selectedAnswer": "15 साल"
+    "selectedAnswer": "15 साल",
+    "savedAt": "2026-12-24T12:48:16.220Z"
   },
   {
-    "questionNo": "B3",
-    "questionText": "यह चिह्न दर्शाता है",
-    "questionImage": "data:image/png;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/...",
-    "options": [
-      { "slno": "1", "text": "बैलगाड़ी प्रतिबंधित है", "selected": true },
-      { "slno": "2", "text": "साइकिल प्रतिबंधित", "selected": false },
-      { "slno": "3", "text": "सभी वाहनों पर प्रतिबंध है।", "selected": false }
-    ],
-    "selectedSlno": "1",
-    "selectedAnswer": "बैलगाड़ी प्रतिबंधित है"
-  },
-  {
-    "questionNo": "B4",
-    "questionText": "आप एक लंबे ट्रक का पीछा कर रहे हैं। आपको उससे काफी दूरी बनाए रखनी चाहिए।",
+    "questionNo": "2",
+    "questionText": "कौन सा चिन्ह \"हल्का नाश्ता\" दर्शाता है?",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "आगे की सड़क का अच्छा दृश्य प्रदान करता है।", "selected": true },
-      { "slno": "2", "text": "अपने पीछे से आ रहे वाहनों को ओवरटेक करने से रोकें।", "selected": false },
-      { "slno": "3", "text": "ट्रैफिक लाइट में बदलाव होने पर आपको जल्दी निकलने की अनुमति देता है।", "selected": false }
+      {
+        "slno": "1",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
     ],
     "selectedSlno": "1",
-    "selectedAnswer": "आगे की सड़क का अच्छा दृश्य प्रदान करता है।"
+    "selectedAnswer": "",
+    "savedAt": "2026-12-25T15:16:06.045Z"
   },
   {
-    "questionNo": "B5",
+    "questionNo": "2",
+    "questionText": "सड़क दुर्घटनाओं का प्रमुख कारण",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "खराब सड़कें",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "चालक की गलती",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "वाहन में यांत्रिक खराबी",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "चालक की गलती",
+    "savedAt": "2026-12-24T13:16:41.809Z"
+  },
+  {
+    "questionNo": "2",
+    "questionText": "यह चिन्ह दर्शाता है…",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "निजी कारों का प्रवेश वर्जित है।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पार्किंग स्थल - टैक्सी",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "पुलिस वाहनों के लिए पार्किंग",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "पार्किंग स्थल - टैक्सी",
+    "savedAt": "2026-12-25T14:28:06.538Z"
+  },
+  {
+    "questionNo": "2",
+    "questionText": "पेट्रोल से चलने वाले वाहन के निकास से निकलने वाला प्रमुख घटक है",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "कार्बन डाईऑक्साइड",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "कार्बन मोनोआक्साइड",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "सल्फर डाइऑक्साइड",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "कार्बन मोनोआक्साइड",
+    "savedAt": "2026-12-25T14:32:34.769Z"
+  },
+  {
+    "questionNo": "2",
+    "questionText": "बाएं हाथ के नियंत्रण वाला वाहन",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "इस्तेमाल किया जा सकता है",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "इसका उपयोग नहीं किया जा सकता",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "इसका उपयोग केवल सिग्नलिंग डिवाइस के साथ ही किया जा सकता है।",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "इसका उपयोग केवल सिग्नलिंग डिवाइस के साथ ही किया जा सकता है।",
+    "savedAt": "2026-12-25T15:12:43.893Z"
+  },
+  {
+    "questionNo": "2",
+    "questionText": "किस साइन पर \"पार्किंग निषेध\" लिखा है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-26T03:37:27.664Z"
+  },
+  {
+    "questionNo": "3",
+    "questionText": "यह चिह्न दर्शाता है",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "छात्रों को प्रतिबंधित किया गया",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पैदल यात्रियों को अनुमति है",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "पैदल यात्रियों का प्रवेश वर्जित है।",
+        "selected": true
+      },
+      {
+        "slno": "4",
+        "text": "पार्किंग निषिद्ध है",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "पैदल यात्रियों का प्रवेश वर्जित है।",
+    "savedAt": "2026-12-24T09:24:43.481Z"
+  },
+  {
+    "questionNo": "3",
+    "questionText": "निम्नलिखित चिह्न दर्शाता है...",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "प्रतिबंध की समाप्ति",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "मत रुकें",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "पार्किंग नहीं",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "अंदर आना मन है",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "प्रतिबंध की समाप्ति",
+    "savedAt": "2026-12-25T14:28:14.080Z"
+  },
+  {
+    "questionNo": "3",
+    "questionText": "निम्नलिखित में से कौन सा तरीका चोर को आपकी कार चुराने से रोकने में मदद कर सकता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "हेडलाइट्स हमेशा चालू रखें",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "घर की अंदर की लाइट हमेशा चालू रखें",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "खिड़कियों पर पंजीकरण संख्या उकेरना",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "खिड़कियों पर पंजीकरण संख्या उकेरना",
+    "savedAt": "2026-12-25T14:32:50.153Z"
+  },
+  {
+    "questionNo": "3",
+    "questionText": "एक्सप्रेसवे से जुड़ने और उससे बाहर निकलने वाली सड़क को कहते हैं-",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पार्श्व लेन",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "इक्स्प्रेस्वै के लिए चोट्टा रास्ता",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "बगल वाली गली",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "पार्श्व लेन",
+    "savedAt": "2026-12-25T14:42:18.176Z"
+  },
+  {
+    "questionNo": "3",
+    "questionText": "यह चिन्ह क्या दर्शाता है?",
+    "questionImage": "data:image/png;base64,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3bgQSBB2/mhWKbHPe4ctAaRIgyZkIqSSlJJJJKf/1PVUkkklKSSSSUsvFvrf9TPrJ1b6y9Sy+nYTr8d95AsDmgEhrdw97mr2pUOl/SzR4ZT/AMW1uSXRNX4vjv1W+qX1i6T9YOn5udhupx6cqtljy5pgl23btY5zvzl7Z6lh+jWfi4gf+ZKt1doOK0xxfQfuuqV1KlSlYGm2jCLj3a38f7kvScfpPJ/BESSWtW+i97NlZ2kEndMEj83hEx2WMAFnIaGkzMkT7kZJJSkkkklP/9X1VMd0e2J806SSkf6bwb95/uS/T/yPxREklI/0/wDJ/FVcfGy6bMgsfWRdabILXaS1jY+l/IV5Q13Oifw8ElNXLx8y+g1ufW0S18hrp9jm2/v/AMhWQLvFv3H/AMkndugzMR5KQ4ST0YRd4t+4/wDkkou8W/cf/JIiSSGLd8e8gnyEKSSSSlJJJJKf/9n/7Q0KUGhvdG9zaG9wIDMuMAA4QklNBCUAAAAAABAAAAAAAAAAAAAAAAAAAAAAOEJJTQPtAAAAAAAQAEgAAAABAAEASAAAAAEAAThCSU0EJgAAAAAADgAAAAAAAAAAAAA/gAAAOEJJTQQNAAAAAAAEAAAAeDhCSU0EGQAAAAAABAAAAB44QklNA/MAAAAAAAkAAAAAAAAAAAEAOEJJTQQKAAAAAAABAAA4QklNJxAAAAAAAAoAAQAAAAAAAAABOEJJTQP1AAAAAABIAC9mZgABAGxmZgAGAAAAAAABAC9mZgABAKGZmgAGAAAAAAABADIAAAABAFoAAAAGAAAAAAABADUAAAABAC0AAAAGAAAAAAABOEJJTQP4AAAAAABwAAD/////////////////////////////A+gAAAAA/////////////////////////////wPoAAAAAP////////////////////////////8D6AAAAAD/////////////////////////////A+gAADhCSU0EAAAAAAAAAgABOEJJTQQCAAAAAAAEAAAAADhCSU0ECAAAAAAAEAAAAAEAAAJAAAACQAAAAAA4QklNBB4AAAAAAAQAAAAAOEJJTQQaAAAAAANJAAAABgAAAAAAAAAAAAAAbAAAAGwAAAAKAFUAbgB0AGkAdABsAGUAZAAtADEAAAABAAAAAAAAAAAAAAAAAAAAAAAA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YgBlACAAUABoAG8AdABvAHMAaABvAHAAAAATAEEAZABvAGIAZQAgAFAAaABvAHQAbwBzAGgAbwBwACAANwAuADAAAAABADhCSU0EBgAAAAAABwAIAAAAAQEA/+ESSGh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8APD94cGFja2V0IGJlZ2luPSfvu78nIGlkPSdXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQnPz4KPD9hZG9iZS14YXAtZmlsdGVycyBlc2M9IkNSIj8+Cjx4OnhhcG1ldGEgeG1sbnM6eD0nYWRvYmU6bnM6bWV0YS8nIHg6eGFwdGs9J1hNUCB0b29sa2l0IDIuOC4yLTMzLCBmcmFtZXdvcmsgMS41Jz4KPHJkZjpSREYgeG1sbnM6cmRmPSdodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjJyB4bWxuczppWD0naHR0cDovL25zLmFkb2JlLmNvbS9pWC8xLjAvJz4KCiA8cmRmOkRlc2NyaXB0aW9uIGFib3V0PSd1dWlkOjA2OWFmNGNmLWQzMmQtMTFlMi05MmE5LWUzMjkyZDlmMmIzMScKICB4bWxuczp4YXBNTT0naHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyc+CiAgPHhhcE1NOkRvY3VtZW50SUQ+YWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOjA2OWFmNGNiLWQzMmQtMTFlMi05MmE5LWUzMjkyZDlmMmIzMTwveGFwTU06RG9jdW1lbnRJRD4KIDwvcmRmOkRlc2NyaXB0aW9uPgoKPC9yZGY6UkRGPgo8L3g6eGFwbWV0YT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCjw/eHBhY2tldCBlbmQ9J3cnPz7/7gAOQWRvYmUAZEAAAAAB/9sAhAABAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgIDAwMDAwMDAwMDAQEBAQEBAQEBAQECAgECAgMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwP/wAARCABsAGwDAREAAhEBAxEB/90ABAAO/8QBogAAAAYCAwEAAAAAAAAAAAAABwgGBQQJAwoCAQALAQAABgMBAQEAAAAAAAAAAAAGBQQDBwIIAQkACgsQAAIBAwQBAwMCAwMDAgYJdQECAwQRBRIGIQcTIgAIMRRBMiMVCVFCFmEkMxdScYEYYpElQ6Gx8CY0cgoZwdE1J+FTNoLxkqJEVHNFRjdHYyhVVlcassLS4vJkg3SThGWjs8PT4yk4ZvN1Kjk6SElKWFlaZ2hpanZ3eHl6hYaHiImKlJWWl5iZmqSlpqeoqaq0tba3uLm6xMXGx8jJytTV1tfY2drk5ebn6Onq9PX29/j5+hEAAgEDAgQEAwUEBAQGBgVtAQIDEQQhEgUxBgAiE0FRBzJhFHEIQoEjkRVSoWIWMwmxJMHRQ3LwF+GCNCWSUxhjRPGisiY1GVQ2RWQnCnODk0Z0wtLi8lVldVY3hIWjs8PT4/MpGpSktMTU5PSVpbXF1eX1KEdXZjh2hpamtsbW5vZnd4eXp7fH1+f3SFhoeIiYqLjI2Oj4OUlZaXmJmam5ydnp+So6SlpqeoqaqrrK2ur6/9oADAMBAAIRAxEAPwDf49+691737r3Xvfuvde9+6910SACSQAOSSbAD+pJ+nv3XuoiZDHygmOuo5ArFWKVMLgMv1UlXIDC/I96LKOJA63pYcQf9Wf8AB1xGTxrLKwyFCVhGqZhV05WIci8pEloxcfm3vYzWnWuFCeB6av727cYstNlafIyKP83iRLlpCbX0hMbHVEvb8fX3okD7evdcP4/W1B04/buXl/pNXJDjIOf0n/KZPuCD/Txgj82Nr+BrXHXuodbW7rhoK6ualxtKKSmqKoQLPJLUSLBE0vhDiGqiEj6LA6CDf6A+99e6BDJdk9nx75qsLjsbi22lT5rFY+POVWPz8ldU0NbT4eoq6+NqPAy4lYqM1VVEZTJ4RJCoJ9MgFaluGOnlWEqdTEP+VP8AP0YjBVU9ZRSSTz/clK/JU8VR40i81PT108NNJpjVYyWhRfUoAb6j3bpnp59+691737r3X//Q3+Pfuvde9+691737r3XvfuvdBV3ksknTHbkUTMskvV3YSIUJVw7bSy4QqykMrBiLEEG/u2ArH06fs1D3tqh4F1H7WA60+v5rdNFgeyfjI+AjO38fub4h9P5bJU2AZsJTV9bVRZsVmQqYsU1JDPX1KxKHmIaUhRzwPeI33gby7tuaeTWtrl0hkXuVWIr3Cladd5v7sLaNn3X2X94otx2u2uLiDmCRFeWNJXVTaRgBWdWKgajgHz62UdkddbM2/wDIX42S4rC0BoMv8Qe06QwSY/FeGePE7p+N1VQSVa0tBTR5CsiiyDgTz+WY629Xqa+V1oxNvZ4w0Sk/sH8z1w03Emm/Rlzjcfs85vIY/l1YLFFHDGscUaRRqLKkaLGij+iogCgf63tTWuadB3rJ7917r3v3Xuve/de697917r3v3Xuve/de6//R3+Pfuvde9+691737r3XvfuvdIDtWn+76z7Dp/r9xsTeNPb+vn27kY7f8ne7LkFfXp22fw7u2f0df5MD1px/zZg/l+CeWP/Ly+DvUjRsQTrNJQVTvyTz/AMDAf6i/vD77ytIuYOR3A41Ap59/n/g67z/3T7SSch/eEsXkJSPfoqD0LQSKWp5FtC1+wdbO+yanV2B8IclIt5Mv8X+zaDWSRpepw3x2zWn/AGrX/CXP+w95YWLt9JtmTQwLX59qnriDzFbCz3XnS0Y5i3ZxSlKaZJ0P+Cv59HjB4uf6c/0H/Iva8CmK16COfPj011Wcw9ExSpyVHHIDp8XnR5y1r6RBGXmLW/AW/vRIHHr3TPNvChEM89LSZGqip0lklmFJNHCiQKXlZyUadQiKW/zZJAJAPv1cV69w49Btufvvbu0clDisrhNy1VVPBjKmJ8Fgs5naV4MuhlonFTQ4l1u0Yu621x/2gLj3TX8unEjZwxUjHzA/Z0LeEzS5lcmPtzTTYrLVOIqY/KJ0M9PFTz+SOQJHqjkhqkIuoI9udNA1FR09+/db697917r/0t/j37r3Xvfuvde9+691737r3Se3ZTNWbY3DSqNX3OCzNPpJAB8+MqogDfixLe91ADVNMdaOqqafir/kP+WnWmL/ADWMfPF15/LhyRyeQr3rvhrtBW+9ajIi+3xO2nanp/t6KmdYENUyqHLMAfre5OIn3mKpd8lzoASGYaiKn4h/l67y/wB046XGwfeCVJXEL71ZntoMOlxpIqDk09OtgDqnA75odzfy6Z83v/MZKmz/AETvqgspwjmGWp6d2Bl4JqCFdpY448RRYxl0yy1huRySCxyg2ctLtOxyljqNqlfmSg64u+4AjXnD3IgSOgTerkede26nGc8c/Z1ZjHs/FsirkajMZpgQzNl8xX1MUjD8vQxTQYwA/wCpWBV/w9nXDqP9XoB09UuJxdCNNFjqGkAQR2pqSCH0D6J+3GvpH4H0Hv1AeI60STxPUuaGKeGWnmQPDNE8MsZuFeKRCjobWNmQkce/da6RVZ1nsPItDJktr4nJyU8VNDBLkqSLITRR0UYhpFSesWaYfbQjQh1XVeB71QenWwzL8LEdKugxlFjEqEoofEKuqkraljJLNJPVSpHG88sszySO7RwqvJ4Cge99a6n+/de697917r//09/j37r3Xvfuvde9+691737r3Uasj81LUw2v5aeeO39dcTL/AMT799vw9eBoyn59aZ381/7Y9Lfy3ZFmhZ6b41R4WRRNHqV8bTbQpZo5fXdGRomBH1vcH3iX95cMYeTpABXxmGftHXdL+6Qnjt4Pf2yL9y3O3SZ4UEd4K+ldVB6/s6v967z2KrIf5WFVDlMfLNJ13m6WaGKuppZYxUfF+erdZESVmXRJjQGv9GFj7yZ5fYPs2xEHH0qfyQdcg/dCzW29w/eKI6gsW/XYUkcf92DoK48wxPlnqxaTeW2I28aZmjrZ76ftsW7Zaq1g6fGabGLVzB9XFioN/Z2cV6igcB1zXP1FT/wAwGZnvbRJWU64qFg1tLH7946hVIP08WofkD3XUTwFet9cJJN1zK5SDGUQCOQDO80oIFwPIIZY+bcHxm39D79V/Tr3QG7o7O7DoXpodsYU5OSbDYTJSyV+Jr5qOGtyMWRGRxkdbi6ULUT4qqip1kUxxOiO5YE6B793+g6ugQt3E6flSvy49Dltuvq645kVNV97FTZOGKinECQg00mIxdS8eqOOJJjFWzzDVa4tpPKn3b7ePVOlP7917r3v3Xuv/9Tf49+691737r3Xvfuvde9+6910fx/r2/2/v3GvWjjP+riOtNL+ahTUB+P/AMAayCmpkdNjdqYZ2hgijeVsBu3D4xxI6LeQo0Vubm9/eJ33oIyNo5Ux3LcvX+XXcj+6Y8J9/wDvAWxUFNG2EagDTF369XRdC9dbExexP5S+4MThYBJW4Wtx8rThKlJf438TexsnXx1AmRvuPLXYzV6y2krYf4ZE8nOn9WOWhEOw2cf200j+fXKf30WaH3h9+bV2wu/3uPIadwJFBgD9nVwlLBBTwRxU8MNPEqgLFBGkUagCwCpGFUAAf09ilhQkdQeOHUj3rrfXvfuvdcdaD6svH19Q4t9fz7917rsEMLqQR/UEEf7ce/de679+691737r3X//V3+Pfuvde9+691737r3XvfuvdY3bSUFidTAcW45+puRwL+/VpTHHrR9OtJD5/9zdT9odbfHbp7Cb2x1B2H8fM/wDIbbPZGJz2P3FjosVV5ns5JsBFj8jT4WuosxHLRYuRmaFysYKg8kgYf/eB5m5T5iO27DBzFBFuljeMZUkSYU4cGSJwT/h672/3c3tn7s+0p52575h9tNyn5U5o2/b5rCa1kspTIiJK5Lo93E8dVlWmsAk1GKZu7+MHbm1dwdMfyr8Vjf4nlqzb+6a/FfxCgoRUUOQOG+OPfe3K4Y6LzLmnjiqILKZaOFWVCSQLXyO5KubVOVuWYYrqN62iAaTxoKYBo37VB65O/eD2feY/ej35mvtrntXG73UjpKKNHrvI3VWKloyxDj4JHBINCerjVzWbmSNaDaeQFxby5ivxeNhX/FlparK1en88Qk+xjrDEkDrHYKAD3Dif8PXJIt5VJvPV4HGRkj9ukp6zJTKDa489U9HEWT+vis3+H531rrl/d2SdLZHM5KuJtqAaKnhNjewpkRodLDghg1/ddOa1PXui/dhdS9hbxTGLhdx5PaRoMRDTVD4bP1WFfJZeOSuE1bVthqiNJqSeCrXhUhl8kalrhUC7IB8z09G6RnUYwx+eR+zoe9pYusxVPVRVkDQs5xoVmnineokpcPQUVVVO8TNeSoqqZ3YtZnLaiLk+9jAA6aOSSOlb791rr3v3Xuv/1t/j37r3Xvfuvde9+691737r3WKX6x/8tF/33+8+9gV/Z1R61XHn183X5Yq0HyZ+QMKDmLu3tqEr/hDv3PxaRfiw02/1vfLX3hUxe5PN8ZI0icH8zQ/5evsR+6RJHdfdn9k5Wyp5asP5QKPL7OjZfyiMscb/ADBPjkzlytTn9x40XBZV/iOxtz0aIgOpY1Lyi9rexf8Ad0uJm9xrCFp2aPwnwSSOHzP7OoB/vMdutv8AgSvcO6jtoxOLmwYsFUOf8dgBJalScjJPDrfbX9K/4C3+299GuOevltQaUUfIdcvfurde9+691737r3Xvfuvde9+691737r3X/9ff49+691737r3Xvfuvde9+691ikFynPAJJFvqOOf8AC3v2oAEHievGuCPL/KCP8tfy6+cn8z6V6b5YfJWEQuvh737fXhSNIbsXchIIGr8Ee+XvvfEye6XOKqDp8ZcU/or19dv3I7r6v7q3sZI8ob/dFApyP9DBQfs006Fv+V9k4KP59fFuMMq1EnaWNpfHrVWP3eMytM10vrP7c9/9a3s6+7tWL3K2xtLdyOM8Mjyx1H/949bif7o/ukDRlVLR6emm9tiD+R639Kndm2aN/BUZ3FrUAXNLHVwz1dvqf8kgaWp+hv8Ao99JxQYr18qQBK18uoj7tjl/4tmE3DlLglJI8VUUNO3JA/fyYo/S1rhgCpH0PvxJHAde65pW7pqjqTEUeNiIBtW1azzWP1v9sSqspH0KkEHg39+4j59e6BHeHaO+8dQ4qTbGJauyVRLuWPLQVeJyeRoqH+CZWqw1IlM+DxctY1RkKqBZ/FJGCKQlwTa5odYpQ9OxKjNRzQetR/l6FvaW4K3MZTLU8srz4+DDbXyVJJUUa0lZDVZhcychQVaIsapNRihhvGyiSJnIa9xa4rQV49NefS997691737r3X//0N/j37r3Xvfuvde9+691737r3WNi1uQP68HkW/1+L+6mmpQR1o18h18dX+eNund+zf5r3z4xWJ3Pm8TRRfI3fVXHQUmYydPTiHL1UOWUQ09POsCxt95qK2A59hWfZdvu9xvXuLON5GIJJRSTgUyRXrIyz9x+ceXOUOVrfaeZL2C2itgAiTyqoFTwUMFFfSlOjlfyPf5iHyV318uf5f8A8Kd07k2Rl+gcZ8jdp1dNjZ+qeu498VFQcxnNwwrXdpptleyshB/GMk5MNRlJImh0wFTCqoHILaHb7u0hgijjiLUxGgNf9MF1Z+3ot3DmLdOa9g5j3bcd1vZr4W1G1XNw0ZXhVonkMZp/peOeI6+qnjcXjMXAIcZjaDGwklvDj6SnpIrknnx08ca3P59ig0JJ49QKGLBWbiQOnH37rfXvfuvdcdK3vpW/9bC/H05/w9+6912AB9LD/W9+69137917r3v3Xuv/0d/j37r3Xvfuvde9+691737r3XBwSpA/oQb/AJ4tz7qQdSHyHWmBKnSc9fMK/m9/yaP5j3zC/mV/Nruf4z/GHdXaHV+d70ylFjt34rcGx8bQ1mTxe2dsQ5uiSmz258TkFkoa9njZmhCMw9LH2WuJkvJ5Ft2ZCoAI0+grxYcOpQnuNruuWtmsJd3ihu0iBIcSYBZqfCjVx5dBl/K4/lJ/zEfh5/MD+HfevyB+OG4+uusthfK/qza+69yVW4dkZZsdm81uWgwdDi2xW39y5bNVMlbW5aGJGip3iJkB1W59ppYp5ruzl+nYRpIC1SuB+TGvTm33e2WvLnMe2x7rFNeTWbhQgkzp9SyKB+Z6+okm4c5UjTjNnZcrrZFqc1V4vDUxUH0zeEVddlRG172amV7fVQePZzkE0BpU9RaqgIoLCoUf4OpTR7yqlINTgcRqAI8ENXlpozblfLUfw+FjccHxfQ/T8+7ivmOtdcBtqsnN8juPK1V7lkhENHCxNiP2FWWKyt9Bb6cG/vfXug03tsvfOZw0WG21WfwmaHM11VNmv4nJQ5KqxyTyzYmkgrse4lig9apVJJCS8a2Ug8+9VI4Dq6MFcMRX5eXSx2Bg9xYajo4txGJ62k27isRV1cNZLVjKVuPqciXycsk8klTNVVNJNEZpZbPJNqsAtvexwz1UmpJp0I3v3Wuurf4n63+v+8f63v3Xuv/S3+Pfuvde9+691737r3Xvfuvde9+690U74tr48l8o6f8AMPyv7Haxt/ymbV68yX05tcVoI/qDf3pVA1fM9LdwIY2P/POg/Yc9OPy1oKaXqvDVTU8Wuh7z+M2SMojQOhpPkT1exmMgUsPGpvf/AA92WlQSOrbYjPeoiDJim/6sydGeT9I/3359+PE9F6iiqPkP8HXL3rrfXvfuvde9+691737r3Xvfuvde9+691//T3+PfuvdRqw1gppTj0ppKuw8KVkssNMW1C/lkhhnlUBb/AEU8+/de6YA+9CDel2up4sRX5aQf43H8Nj/3v37r3XC++D/Y2opv/wAdMu11/HPiSx9+691yI3tzZtrAcWvHlj/r3/cX37r3QC9f9c9sbG3B3FV4TcPXdTSdg9rVnYUsGT25ubz4uoymy9k4KbHxT0u44o62Ff7uCUSlI2Lysumyhm3jpQ0sUgj1xtqVaYYZ+fw4+z+fUntXr/uDsLZVbtzKbp61xdFHmNobmeroNp7nnq1k2LvHAb5p6eIVW8Ep1+9qNuJCXYHxrIWsbaT7p60uo7O4W4jjYuFYZI/EpU+XoT0OEce8nRHGQ2wA6BgP4PlWtqAYc/x0XHPvXSHrmId535yO2Lc3thsrf/D/AJf3v3XuuvDvS5/3I7Xt+P8AcLlr/wCxP8f59+690745Mskcgy9RjqiUuPEcdSVNJGsekXEi1NbWs76vyCot+PfuvdOPv3Xuve/de697917r/9Tf49+691737r3Xvfuvde9+691737r3SeHm+9zP2f3WryweXxfwvR9x/DodPj8v7uvx+O/l4vb+z7917r1Z979tVfcfffbfaVXm8X8O1ePxJq06f3fJo16dP5vf+z7917p+i0+OPRfRoTRe99Okab35vb37r3XP37r3Xvfuvde9+691737r3Xvfuvde9+691//ZUgAH8KI7AAAFBRD4XWVrO6lSAAfwszsAAAUFRlx6EQAAAA==",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पुल की ऊंचाई",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "समुद्र तल से सड़क की ऊंचाई",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "बाढ़ मापक",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "बाढ़ मापक",
+    "savedAt": "2026-12-25T15:12:29.357Z"
+  },
+  {
+    "questionNo": "3",
+    "questionText": "यह चिह्न दर्शाता है",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "केवल 3.5 मीटर से अधिक ऊंचाई वाले वाहनों के लिए प्रवेश की अनुमति है।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "केवल 3.5 मीटर से अधिक चौड़ाई वाले वाहनों के लिए प्रवेश की अनुमति है।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "3.5 मीटर से अधिक ऊंचाई वाले वाहनों के लिए प्रवेश की अनुमति नहीं है।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "केवल 3.5 मीटर से अधिक ऊंचाई वाले वाहनों के लिए प्रवेश की अनुमति है।",
+    "savedAt": "2026-12-25T15:16:19.949Z"
+  },
+  {
+    "questionNo": "3",
+    "questionText": "80 किमी प्रति घंटे की रफ्तार से चल रहे वाहन को रोकने के लिए आवश्यक न्यूनतम दूरी",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "40 मीटर",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "30 मीटर",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "57 मीटर",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "57 मीटर",
+    "savedAt": "2026-12-26T03:37:43.640Z"
+  },
+  {
+    "questionNo": "4",
+    "questionText": "यह चिह्न दर्शाता है",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "बांए मुड़िए",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "दांए मुड़िए",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "वाई-इंटर सेक्शन",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "वाई-इंटर सेक्शन",
+    "savedAt": "2026-12-24T09:24:56.489Z"
+  },
+  {
+    "questionNo": "4",
+    "questionText": "आप एक टी-जंक्शन पर प्रतीक्षा कर रहे हैं, बाईं ओर से एक वाहन आ रहा है और दाहिनी ओर का सिग्नल जल-बुझ रहा है, आपको क्या करना चाहिए?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "तेजी से गति बढ़ाओ और आगे बढ़ो",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "धीरे-धीरे आगे बढ़ें",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "वाहन के दाईं ओर मुड़ने तक प्रतीक्षा करें",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "वाहन के दाईं ओर मुड़ने तक प्रतीक्षा करें",
+    "savedAt": "2026-12-24T13:16:58.409Z"
+  },
+  {
+    "questionNo": "4",
+    "questionText": "कौन सा चिन्ह \"बाएं हेयर पिन बेंड\" को दर्शाता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-25T14:28:22.616Z"
+  },
+  {
+    "questionNo": "4",
+    "questionText": "कौन सा चिन्ह \"एक तरफा यातायात\" दर्शाता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-25T15:12:52.509Z"
+  },
+  {
+    "questionNo": "4",
+    "questionText": "कौन सा चिन्ह \"बाएं मुड़ने का उल्टा रास्ता\" दर्शाता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-25T15:16:42.165Z"
+  },
+  {
+    "questionNo": "4",
+    "questionText": "यह चिह्न दर्शाता है",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "बाईं ओर की सड़क",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "गति सीमा",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "एक्सेल भार सीमा",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "एक्सेल भार सीमा",
+    "savedAt": "2026-12-26T03:37:51.128Z"
+  },
+  {
+    "questionNo": "5",
+    "questionText": "लंबी यात्रा से पहले जांच करने योग्य बातें",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "ईंधन, तेल, ब्रेक फ्लूइड, शीतलक, टायर की स्थिति",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "स्पेयर व्हील, औजार, सभी ड्राइव बेल्टों का तनाव",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "ऊपर के सभी",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "ऊपर के सभी",
+    "savedAt": "2026-12-24T09:25:07.665Z"
+  },
+  {
+    "questionNo": "5",
     "questionText": "ब्लाइंड जंक्शन पर आपको रुकना होगा।",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "केवल तभी जब मुख्य सड़क पर यातायात हो", "selected": false },
-      { "slno": "2", "text": "लाइन के पीछे रहें और जैसे-जैसे दृष्टि बेहतर होती जाए, धीरे-धीरे आगे बढ़ें।", "selected": true },
-      { "slno": "3", "text": "केवल तभी जब आप दाईं ओर मुड़ रहे हों", "selected": false }
+      {
+        "slno": "1",
+        "text": "केवल तभी जब मुख्य सड़क पर यातायात हो",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "लाइन के पीछे रहें और जैसे-जैसे दृष्टि बेहतर होती जाए, धीरे-धीरे आगे बढ़ें।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "केवल तभी जब आप दाईं ओर मुड़ रहे हों",
+        "selected": false
+      }
     ],
     "selectedSlno": "2",
-    "selectedAnswer": "लाइन के पीछे रहें और जैसे-जैसे दृष्टि बेहतर होती जाए, धीरे-धीरे आगे बढ़ें।"
+    "selectedAnswer": "लाइन के पीछे रहें और जैसे-जैसे दृष्टि बेहतर होती जाए, धीरे-धीरे आगे बढ़ें।",
+    "savedAt": "2026-12-24T12:49:06.043Z"
   },
   {
-    "questionNo": "B6",
+    "questionNo": "5",
+    "questionText": "कौन सा चिह्न \"बाएं हाथ की वक्र रेखा\" को दर्शाता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-24T13:17:21.057Z"
+  },
+  {
+    "questionNo": "5",
+    "questionText": "किस चिन्ह पर \"सड़क पर जानवर\" लिखा है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-25T14:28:29.216Z"
+  },
+  {
+    "questionNo": "5",
+    "questionText": "यहां पार्किंग निषिद्ध है",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "एक मार्ग",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "संकरी गलियाँ",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "पैदल मार्ग और यातायात संकेत",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "पैदल मार्ग और यातायात संकेत",
+    "savedAt": "2026-12-25T14:33:22.929Z"
+  },
+  {
+    "questionNo": "5",
+    "questionText": "कौन सा चिन्ह \"रुकें\" दर्शाता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-25T14:42:43.922Z"
+  },
+  {
+    "questionNo": "5",
+    "questionText": "कौन सा चिह्न \"भार सीमा\" दर्शाता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-25T15:13:01.293Z"
+  },
+  {
+    "questionNo": "5",
+    "questionText": "आप दुर्घटनास्थल पर पहुंचते हैं। मोटरसाइकिल सवार बेहोश है। आपकी पहली प्राथमिकता घायलों की मदद करना है।",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "रक्तस्राव",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "साँस लेने",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "टूटी हुई हड्डी",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "साँस लेने",
+    "savedAt": "2026-12-25T15:17:11.429Z"
+  },
+  {
+    "questionNo": "5",
+    "questionText": "बीमा समाप्त हो चुके वाहन को चलाने के लिए, एक व्यक्ति को",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "किसी भी दुर्घटना या तीसरे पक्ष को होने वाले नुकसान से बचने के लिए सावधानीपूर्वक वाहन चलाना चाहिए।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "गाड़ी नहीं चलानी चाहिए",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "यदि चालक के पास वैध व्यक्तिगत जीवन बीमा पॉलिसी है तो वह वाहन चला सकता है।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "गाड़ी नहीं चलानी चाहिए",
+    "savedAt": "2026-12-26T03:38:12.072Z"
+  },
+  {
+    "questionNo": "6",
+    "questionText": "अन्य वाहनों के बहुत करीब न चलने का सबसे अच्छा कारण क्या है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "निकास धुएं से बचने के लिए",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पहियों से निकलने वाले धूल के कणों से बचने के लिए",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "आगे की यातायात स्थितियों को बेहतर ढंग से देखने के लिए और सामने वाले वाहन के अचानक रुकने की स्थिति में उससे टकराने से बचने के लिए।",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "आगे की यातायात स्थितियों को बेहतर ढंग से देखने के लिए और सामने वाले वाहन के अचानक रुकने की स्थिति में उससे टकराने से बचने के लिए।",
+    "savedAt": "2026-12-24T09:25:23.537Z"
+  },
+  {
+    "questionNo": "6",
+    "questionText": "आप एक लंबे ट्रक का पीछा कर रहे हैं। आपको उससे काफी दूरी बनाए रखनी चाहिए।",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "आगे की सड़क का अच्छा दृश्य प्रदान करता है।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "अपने पीछे से आ रहे वाहनों को ओवरटेक करने से रोकें।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "ट्रैफिक लाइट में बदलाव होने पर आपको जल्दी निकलने की अनुमति देता है।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "आगे की सड़क का अच्छा दृश्य प्रदान करता है।",
+    "savedAt": "2026-12-25T15:17:30.989Z"
+  },
+  {
+    "questionNo": "6",
     "questionText": "दुर्घटना के बाद चालक सदमे में है। ऐसे में आपको क्या करना चाहिए?",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "उन्हें पीने के लिए कुछ दें", "selected": false },
-      { "slno": "2", "text": "उन्हें अकेला छोड़े बिना उन्हें आश्वस्त करें।", "selected": true },
-      { "slno": "3", "text": "उनसे पूछिए कि दुर्घटना का कारण कौन है।", "selected": false }
+      {
+        "slno": "1",
+        "text": "उन्हें पीने के लिए कुछ दें",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "उन्हें अकेला छोड़े बिना उन्हें आश्वस्त करें।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "उनसे पूछिए कि दुर्घटना का कारण कौन है।",
+        "selected": false
+      }
     ],
     "selectedSlno": "2",
-    "selectedAnswer": "उन्हें अकेला छोड़े बिना उन्हें आश्वस्त करें।"
+    "selectedAnswer": "उन्हें अकेला छोड़े बिना उन्हें आश्वस्त करें।",
+    "savedAt": "2026-12-24T12:49:18.747Z"
   },
   {
-    "questionNo": "B7",
+    "questionNo": "6",
+    "questionText": "कौन सा संकेत \"आगे सड़क चौड़ी हो रही है\" दर्शाता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-25T14:28:37.337Z"
+  },
+  {
+    "questionNo": "6",
+    "questionText": "निम्नलिखित चिह्न दर्शाता है...",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "अंदर आना मन है",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "एक तरफ़ा रास्ता",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "गति सीमा समाप्त",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "उपरोक्त में से कोई नहीं।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "एक तरफ़ा रास्ता",
+    "savedAt": "2026-12-25T15:13:18.381Z"
+  },
+  {
+    "questionNo": "6",
+    "questionText": "सड़क के किनारे लगातार दोहरी पीली पट्टी यह दर्शाती है कि...",
+    "questionImage": "data:image/png;base64,/9j/4AAQSkZJRgABAgEASABIAAD/4QzQRXhpZgAATU0AKgAAAAgABwESAAMAAAABAAEAAAEaAAUAAAABAAAAYgEbAAUAAAABAAAAagEoAAMAAAABAAIAAAExAAIAAAAUAAAAcgEyAAIAAAAUAAAAhodpAAQAAAABAAAAnAAAAMgAAABIAAAAAQAAAEgAAAABQWRvYmUgUGhvdG9zaG9wIDcuMAAyMDEzOjA2OjExIDEzOjE2OjA3AAAAAAOgAQADAAAAAf//AACgAgAEAAAAAQAAAGygAwAEAAAAAQAAAGwAAAAAAAAABgEDAAMAAAABAAYAAAEaAAUAAAABAAABFgEbAAUAAAABAAABHgEoAAMAAAABAAIAAAIBAAQAAAABAAABJgICAAQAAAABAAALogAAAAAAAABIAAAAAQAAAEgAAAAB/9j/4AAQSkZJRgABAgEASABIAAD/7QAMQWRvYmVfQ00AAv/uAA5BZG9iZQBkgAAAAAH/2wCEAAwICAgJCAwJCQwRCwoLERUPDAwPFRgTExUTExgRDAwMDAwMEQwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwBDQsLDQ4NEA4OEBQODg4UFA4ODg4UEQwMDAwMEREMDAwMDAwRDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDP/AABEIAGwAbAMBIgACEQEDEQH/3QAEAAf/xAE/AAABBQEBAQEBAQAAAAAAAAADAAECBAUGBwgJCgsBAAEFAQEBAQEBAAAAAAAAAAEAAgMEBQYHCAkKCxAAAQQBAwIEAgUHBggFAwwzAQACEQMEIRIxBUFRYRMicYEyBhSRobFCIyQVUsFiMzRygtFDByWSU/Dh8WNzNRaisoMmRJNUZEXCo3Q2F9JV4mXys4TD03Xj80YnlKSFtJXE1OT0pbXF1eX1VmZ2hpamtsbW5vY3R1dnd4eXp7fH1+f3EQACAgECBAQDBAUGBwcGBTUBAAIRAyExEgRBUWFxIhMFMoGRFKGxQiPBUtHwMyRi4XKCkkNTFWNzNPElBhaisoMHJjXC0kSTVKMXZEVVNnRl4vKzhMPTdePzRpSkhbSVxNTk9KW1xdXl9VZmdoaWprbG1ub2JzdHV2d3h5ent8f/2gAMAwEAAhEDEQA/APQ77rRc8B7gAdBKh693+kd95SyP5+z+sUNZk5S4panc9W2AKGnRJ693+kd95S9e7/SO+8oaSbxy7n7U0OwSevd/pHfeUvXu/wBI77yhpJccu5+1VDsEnr3f6R33lL17v9I77yhpJccu5+1VDsEnr3f6R33lL17v9I77yhpJccu5+1VDsEnr3f6R33lL17v9I77yhpJccu5+1VDsEnr3f6R33lG9Wz7Hu3HdviZ1hVVY/wC0P9tOjKVS1O3f+tFBA006v//Q9AyP5+z+sUNcV1//ABo09L61m9Pd091pxrnV+p6kbtv523aqA/xw0HT9luJ/43/zFUJcvkMiRHclsjJChr0fRElHozcvqPTac3Kp+xWXt3jHJ3FrT9Dc7+U1XLMJtbHWWWhjGAuc46AAd037vl/dT7kO7VSXA5n+NzAoy7acfBdkU1uLWXb9u8D8/Zt9qE3/ABv0vcGM6U5znGGgWakngfRS+75f3fxV7kO76Gkp9Px8rKwqcjJr+y3WtD3UTuLJ12Od+8iZOPVi0WZORcK6aml9jyNA0CXFL7vl/d/FXuQ7oEl59d/jfw2WvbV051lbXEMebI3Afnbdv5yVP+Ntl9rKaekvstscGsYLNSTo0fRS+75f3fxV7kO76Ckj42FfZj12XgU3PaC+r6W0kfQ3fnbVDqAx+nYV2dl3Cuihhe9xHYdh/Kcl93y/uq9yHdGrH/aH+2vNHf44cUOIb0xxbJgmzkf5q6T/AJ71/wDMn/nF9kO31tn2ffrzG7fCIwZAD6dx+1ByQ016v//R4f69f+LDq/8A4af+Vbf+K76oftrqn7Sy2TgYLgYPFlvLGf1WfTcqXXuj5XWv8YnUOm4jZsvzHgns1s+97v5LV7f0Lo2H0PplHTcNsVUtgu7ucfp2O/lPckpvgQIHC86/xt/W0YWCOhYdkZOWJyS06tq/c/66u0+sPXMXoPSb+pZR9tTfYzu550rrH9Zy+ceq9Syeq9Qv6hlu33ZDy9x/6lv9lqSmqvRP8U/1PHUMz9u5rJxMV0Y7XDR9o/O/qVf9WuQ+rPQMn6w9Yp6bj6B53W2dmVj6byvovpnTsTpeDTgYbNlGO0MYPh+c7+U5JTaXlv8Ajf8ArYGsb9XcKz3Oh+a5p4HNdH/f3ruPrb9Y8f6udGuz7SDbGzHr7usP0P8AN+k9fOuZl35uVbl5Li+69xfY49yUlIV6h/ii+p/qP/5x5zPYwluExw5d+ff/AGfzFxn1M+rN31k61VhNluOyH5Vg/NrH/f3/AJi+h8TEx8PGqxcZgropaGVsHAASUmXkP+N762jJyG/V/Dsmmgh2Y5p0c/llX/W/pf113f16+tNf1b6JZkNM5l81YrP5ZH0/6tbfcvnu62y+191ri+yxxc9x5LiZcUlMF6R/+Zz/ANCf4rzdekf/AJnP/Qn+KCn/0us+q3QcKjrPW+s72X5eTmW17m/4JjT/ADP9d3+EXUrybpP1r/Yf+Mfq2Dkv29Pz8t7Xzwyyf0dv/fXr1hJT4x/jh63nZHWWdJfW6nExQHsnixzh/Pf2foLz1e6f40vqt+2ui/bsZk53TwXtgauq5tr/ALP84vC+ElPuf+KroGD0/wCr9fUa3tuys8b7bG67QPo0f2Pz1268W/xT/W09N6j+xMt8Yea79CXHRlv/AJG1e0pKfCv8a3W87P8ArG/BvrdRj4Ptprd+dI3G/wDt/mLil7P/AI2/qqeo9Ob1rEZOVhCLgBq6r/1F/wBQvGElPv8A/i46Bg9I+rtFuO9t92a0XXXt1BJ+jW3+RWuqXkf+KH62mjIP1dzH/oriX4bnHh/59P8A1z8xeupKfn//ABkdbzuq/WW+vKrdRXhE00Uu7NB/nP8Ar301yq9b/wAcP1VN1LPrDiMl9IFeYAOWcV2n+p9BeSJKUvSP/wAzn/oT/Febr0j/APM5/wChP8UFP//T4f68kj649WI0Iynx969W/wAV/wBbf230n7BlvnPwAGknl9X0a7P7P0Hryr68sefrf1chpI+1WdvNVfq51nN6D1ejqWOHfonfpGQYcw/zjD/ZSU/SpAIg6g8heCf4yfqqegdbddQ2MDNJsoI4a7/CU/2fpL3LpvUcXqeDTn4rt1N7Q9p8J5a7+U1Zn1y+rlX1j6HdgmBkNG/Gee1g+j/Zf+ekp+c2Ocxwe0w5pkEdiF77/i7+tY+sXRWi9wPUMQCvIHd2nsu/trwa/FyMe59F1bmWVOLXtIMgha/1R+sGV9XOtU59YcaSdmTXBh1Z+l/m/TSU/RllbLK3V2NDmPBa5p4IOjgvnr6+fVh/1d67bSwH7HkTbiu/kk6s/wCtu9q+gcTLx8zGqysd4fTe0PrcO7XCQue/xgfVdv1j6E+qoA5uNNuKe5I+lV/11JT8/wBF9uPcy+lxZbW4OY8aEEcFfQv1G+s9f1k6HXlEgZdMV5TB2eB9OP3bF89PpuY9zHscHNJDgQdCF0X1D+st/wBW+t13PDvsV8V5TIP0TxZ/WrSU/QGTjU5ePZjXtD6bmlljT3DhBXzp9b/q7f8AV3rd2A8E0k78Z/71Z+h/m/QX0bVbXdW22pwfXYA5jhwQdQVyH+Mz6q/t7ohycZs5+ADZXHLmDW2r/N9zElPg69I//M5/6E/xXnJrsBgtII50K9Gg/wDjOxBn7TxHml2U/wD/1O7ysTEdk2ufj1OcXElzq2kn4uLUL7Fhf9xqf+22f+RVrI/n7P6xQ1lzJ4pa9S2wBQ8lq2tqaGVAVsHDWDaP81qlud4n70ySFnulE7FxHuL30VOc7VznVtJJ83Fqb7Fhf9xqf+22f+RRkkrPcqodlMAY0MrGxg4a3QD4Nan3O/eP3lMklZ7qRHEw3Eudj0knUk1sJP8A0U32LC/7jU/9ts/8ijJJWe5VQ7Kb7Whrfa0aBo0AHkAn3O8T96ZJKz3Uh+x4R1ONTJ5/Rs/8irXoY/7N9L0q/T9T+b2t2/5kbUNWP+0P9tGJNS16f91FBA083//V9AyP5+z+sUNWrvsnqv3b906xESofqX/CfgsyYHFL1Dc922DoNOiBJH/Uv+E/BL9S/wCE/BNofvD/AJyb8CgSR/1L/hPwS/Uv+E/BKh+8P+cq/AoEkf8AUv8AhPwS/Uv+E/BKh+8P+cq/AoEkf9S/4T8Ev1L/AIT8EqH7w/5yr8CgSR/1L/hPwS/Uv+E/BKh+8P8AnKvwKBWP+0P9tN+pf8J+CL+rfZfz/T3eUynRAqXqG3j+9FBO2nV//9n/7RF8UGhvdG9zaG9wIDMuMAA4QklNBCUAAAAAABAAAAAAAAAAAAAAAAAAAAAAOEJJTQPtAAAAAAAQAEgAAAABAAEASAAAAAEAAThCSU0EJgAAAAAADgAAAAAAAAAAAAA/gAAAOEJJTQQNAAAAAAAEAAAAeDhCSU0EGQAAAAAABAAAAB44QklNA/MAAAAAAAkAAAAAAAAAAAEAOEJJTQQKAAAAAAABAAA4QklNJxAAAAAAAAoAAQAAAAAAAAABOEJJTQP1AAAAAABIAC9mZgABAGxmZgAGAAAAAAABAC9mZgABAKGZmgAGAAAAAAABADIAAAABAFoAAAAGAAAAAAABADUAAAABAC0AAAAGAAAAAAABOEJJTQP4AAAAAABwAAD/////////////////////////////A+gAAAAA/////////////////////////////wPoAAAAAP////////////////////////////8D6AAAAAD/////////////////////////////A+gAADhCSU0EAAAAAAAAAgABOEJJTQQCAAAAAAAEAAAAADhCSU0ECAAAAAAAEAAAAAEAAAJAAAACQAAAAAA4QklNBB4AAAAAAAQAAAAAOEJJTQQaAAAAAAM7AAAABgAAAAAAAAAAAAAAbAAAAGwAAAADADMAMgA4AAAAAQAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAABsAAAAbAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAbnVsbAAAAAIAAAAGYm91bmRzT2JqYwAAAAEAAAAAAABSY3QxAAAABAAAAABUb3AgbG9uZwAAAAAAAAAATGVmdGxvbmcAAAAAAAAAAEJ0b21sb25nAAAAbAAAAABSZ2h0bG9uZwAAAGwAAAAGc2xpY2VzVmxMcwAAAAFPYmpjAAAAAQAAAAAABXNsaWNlAAAAEgAAAAdzbGljZUlEbG9uZwAAAAAAAAAHZ3JvdXBJRGxvbmcAAAAAAAAABm9yaWdpbmVudW0AAAAMRVNsaWNlT3JpZ2luAAAADWF1dG9HZW5lcmF0ZWQAAAAAVHlwZWVudW0AAAAKRVNsaWNlVHlwZQAAAABJbWcgAAAABmJvdW5kc09iamMAAAABAAAAAAAAUmN0MQAAAAQAAAAAVG9wIGxvbmcAAAAAAAAAAExlZnRsb25nAAAAAAAAAABCdG9tbG9uZwAAAGwAAAAAUmdodGxvbmcAAABsAAAAA3VybFRFWFQAAAABAAAAAAAAbnVsbFRFWFQAAAABAAAAAAAATXNnZVRFWFQAAAABAAAAAAAGYWx0VGFnVEVYVAAAAAEAAAAAAA5jZWxsVGV4dElzSFRNTGJvb2wBAAAACGNlbGxUZXh0VEVYVAAAAAEAAAAAAAlob3J6QWxpZ25lbnVtAAAAD0VTbGljZUhvcnpBbGlnbgAAAAdkZWZhdWx0AAAACXZlcnRBbGlnbmVudW0AAAAPRVNsaWNlVmVydEFsaWduAAAAB2RlZmF1bHQAAAALYmdDb2xvclR5cGVlbnVtAAAAEUVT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dGlvbiBhYm91dD0ndXVpZDpkYTRiZjBmZC1kMjZhLTExZTItOWMzMi1mMGE2ZGMwMmU3ZmEnCiAgeG1sbnM6eGFwTU09J2h0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8nPgogIDx4YXBNTTpEb2N1bWVudElEPmFkb2JlOmRvY2lkOnBob3Rvc2hvcDpkYTRiZjBmNi1kMjZhLTExZTItOWMzMi1mMGE2ZGMwMmU3ZmE8L3hhcE1NOkRvY3VtZW50SUQ+CiA8L3JkZjpEZXNjcmlwdGlvbj4KCjwvcmRmOlJERj4KPC94OnhhcG1ldGE+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAo8P3hwYWNrZXQgZW5kPSd3Jz8+/+4ADkFkb2JlAGSAAAAAAf/bAIQADAgICAkIDAkJDBELCgsRFQ8MDA8VGBMTFRMTGBEMDAwMDAwRDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAENCwsNDg0QDg4QFA4ODhQUDg4ODhQRDAwMDAwREQwMDAwMDBEMDAwMDAwMDAwMDAwMDAwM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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पार्किंग की अनुमति है",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पार्किंग और रुकना प्रतिबंधित है",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "आगे निकलना प्रतिबंधित है",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "पार्किंग और रुकना प्रतिबंधित है",
+    "savedAt": "2026-12-25T14:33:40.041Z"
+  },
+  {
+    "questionNo": "6",
+    "questionText": "निम्नलिखित चिह्न दर्शाता है...",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "दाहिनी ओर से प्रवेश निषिद्ध है",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "बाईं ओर से प्रवेश निषिद्ध है",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "ओवरटेकिंग प्रतिबंधित है",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "ओवरटेकिंग प्रतिबंधित है",
+    "savedAt": "2026-12-25T14:42:47.770Z"
+  },
+  {
+    "questionNo": "6",
+    "questionText": "आप एक व्यस्त चौराहे के पास पहुँचते समय गलत लेन में हैं, आपको",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "उसी लेन में आगे बढ़ते रहें",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "दूसरी लेन खाली होने तक रुकें",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "संकेत दिखाएं और पार करें",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "उसी लेन में आगे बढ़ते रहें",
+    "savedAt": "2026-12-26T03:38:27.401Z"
+  },
+  {
+    "questionNo": "7",
+    "questionText": "वाहन पार्क करते समय, आपको चाहिए कि",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "वाहन को इस प्रकार पार्क करें कि वह अन्य सड़क उपयोगकर्ताओं के लिए बाधा या असुविधा उत्पन्न न करे।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "फुटपाथ के समानांतर",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "फुटपाथ के समकोण पर",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "वाहन को इस प्रकार पार्क करें कि वह अन्य सड़क उपयोगकर्ताओं के लिए बाधा या असुविधा उत्पन्न न करे।",
+    "savedAt": "2026-12-24T09:25:33.626Z"
+  },
+  {
+    "questionNo": "7",
+    "questionText": "निम्नलिखित चिह्न दर्शाता है...",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "मार्ग बंद",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पार्किंग नहीं",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "गति सीमा का अंत",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "गति सीमा का अंत",
+    "savedAt": "2026-12-25T14:33:54.865Z"
+  },
+  {
+    "questionNo": "7",
     "questionText": "आप चलने ही वाले हैं, आपको हमेशा",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "अपने दर्पणों का उपयोग करके पीछे देखें और उचित संकेत दें।", "selected": true },
-      { "slno": "2", "text": "इंडिकेटर के साथ बाईं ओर सिग्नल दें और आगे बढ़ें", "selected": false },
-      { "slno": "3", "text": "केवल बाईं ओर के दर्पण का उपयोग करें और तुरंत आगे बढ़ें।", "selected": false }
+      {
+        "slno": "1",
+        "text": "अपने दर्पणों का उपयोग करके पीछे देखें और उचित संकेत दें।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "इंडिकेटर के साथ बाईं ओर सिग्नल दें और आगे बढ़ें",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "केवल बाईं ओर के दर्पण का उपयोग करें और तुरंत आगे बढ़ें।",
+        "selected": false
+      }
     ],
     "selectedSlno": "1",
-    "selectedAnswer": "अपने दर्पणों का उपयोग करके पीछे देखें और उचित संकेत दें।"
+    "selectedAnswer": "अपने दर्पणों का उपयोग करके पीछे देखें और उचित संकेत दें।",
+    "savedAt": "2026-12-24T12:49:39.499Z"
   },
   {
-    "questionNo": "B8",
+    "questionNo": "7",
+    "questionText": "आपको अभी-अभी एक मोटरसाइकिल सवार ने अचानक से ओवरटेक किया है जो तेज़ी से आगे निकलने की कोशिश कर रहा है। आपको...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "हॉर्न बजाओ और अपनी गति बढ़ाओ",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "आगे चल रहे मोटरसाइकिल सवार के लिए सुरक्षित दूरी बनाए रखने के लिए गति धीमी करें।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "अपनी बत्तियाँ ज़ोर-ज़ोर से चमकाना शुरू करें",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "आगे चल रहे मोटरसाइकिल सवार के लिए सुरक्षित दूरी बनाए रखने के लिए गति धीमी करें।",
+    "savedAt": "2026-12-24T13:17:49.225Z"
+  },
+  {
+    "questionNo": "7",
+    "questionText": "राज्य और राष्ट्रीय राजमार्गों पर हेलमेट पहनना अनिवार्य है।",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "अनिवार्य",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "ज़रूरी",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "वैकल्पिक",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "अनिवार्य",
+    "savedAt": "2026-12-25T14:28:47.552Z"
+  },
+  {
+    "questionNo": "7",
+    "questionText": "निम्नलिखित चिह्न दर्शाता है...",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "यू-टर्न प्रतिबंधित है",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "दाएँ मुड़ना मना है",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "बाईं ओर से ओवरटेक करना प्रतिबंधित है",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "बाएँ मुड़ना मना है",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "दाएँ मुड़ना मना है",
+    "savedAt": "2026-12-25T14:42:55.762Z"
+  },
+  {
+    "questionNo": "7",
+    "questionText": "हल्के मोटर वाहन (कार, जीप आदि) चलाने के लिए आपकी न्यूनतम आयु होनी चाहिए",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "16 साल",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "18 वर्ष",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "20 साल",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "18 वर्ष",
+    "savedAt": "2026-12-25T15:13:26.773Z"
+  },
+  {
+    "questionNo": "7",
+    "questionText": "कौन सा चिन्ह \"राइट हेयर पिन बेंड\" को दर्शाता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-25T15:17:52.342Z"
+  },
+  {
+    "questionNo": "7",
+    "questionText": "वाहन चालक को यू-टर्न नहीं लेना चाहिए।",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "ऐसी सड़क पर जहां यातायात प्रतिबंध नहीं हैं",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "एक व्यस्त सड़क पर",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "जब बाईं ओर से वाहन गुजर रहे हों",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "एक व्यस्त सड़क पर",
+    "savedAt": "2026-12-26T03:38:39.656Z"
+  },
+  {
+    "questionNo": "8",
+    "questionText": "सार्वजनिक स्थान पर अपंजीकृत वाहन का उपयोग करना",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "गैरकानूनी",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "कानूनी",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "यदि अत्यावश्यकता हो तो कानूनी सहायता ली जा सकती है।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "गैरकानूनी",
+    "savedAt": "2026-12-24T09:25:45.961Z"
+  },
+  {
+    "questionNo": "8",
+    "questionText": "निजी वाहनों में ले जाने की अनुमति प्राप्त यात्रियों की संख्या दर्ज की जाती है...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पंजीयन प्रमाणपत्र",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "कर टोकन",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "आज्ञा देना",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "पंजीयन प्रमाणपत्र",
+    "savedAt": "2026-12-25T15:18:02.453Z"
+  },
+  {
+    "questionNo": "8",
     "questionText": "पीली बत्ती तब चमकती है जब...",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "ट्रैफिक लाइटें काम नहीं कर रही हैं", "selected": false },
-      { "slno": "2", "text": "आपको गति धीमी करनी चाहिए और सावधानी से आगे बढ़ना चाहिए।", "selected": true },
-      { "slno": "3", "text": "पुरुष काम पर हैं", "selected": false }
+      {
+        "slno": "1",
+        "text": "ट्रैफिक लाइटें काम नहीं कर रही हैं",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "आपको गति धीमी करनी चाहिए और सावधानी से आगे बढ़ना चाहिए।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "पुरुष काम पर हैं",
+        "selected": false
+      }
     ],
     "selectedSlno": "2",
-    "selectedAnswer": "आपको गति धीमी करनी चाहिए और सावधानी से आगे बढ़ना चाहिए।"
+    "selectedAnswer": "आपको गति धीमी करनी चाहिए और सावधानी से आगे बढ़ना चाहिए।",
+    "savedAt": "2026-12-25T14:29:06.738Z"
   },
   {
-    "questionNo": "B9",
-    "questionText": "यू-टर्न लेते समय सिग्नल",
+    "questionNo": "8",
+    "questionText": "अनियंत्रित चौराहे में प्रवेश करते समय",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "बाएं मोड़ का संकेत", "selected": false },
-      { "slno": "2", "text": "दाएं मुड़ें संकेत", "selected": true },
-      { "slno": "3", "text": "धीमा होने का संकेत", "selected": false }
+      {
+        "slno": "1",
+        "text": "गति कम करें और सावधानी से आगे बढ़ें।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "रुकना",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "यदि सड़क साफ हो तो उसी गति से आगे बढ़ें",
+        "selected": false
+      }
     ],
-    "selectedSlno": "2",
-    "selectedAnswer": "दाएं मुड़ें संकेत"
+    "selectedSlno": "1",
+    "selectedAnswer": "गति कम करें और सावधानी से आगे बढ़ें।",
+    "savedAt": "2026-12-25T14:34:11.089Z"
   },
   {
-    "questionNo": "B11",
+    "questionNo": "8",
+    "questionText": "दो सेकंड का नियम क्या दर्शाता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "एम.एस.एम.",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पी.एस.एल.",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "आगे वाले वाहन से सुरक्षित दूरी बनाए रखें।",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "आगे वाले वाहन से सुरक्षित दूरी बनाए रखें।",
+    "savedAt": "2026-12-25T14:43:15.906Z"
+  },
+  {
+    "questionNo": "8",
+    "questionText": "कौन सा चिह्न \"एक्सल लोड लिमिट\" को दर्शाता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "",
+        "selected": true
+      },
+      {
+        "slno": "4",
+        "text": "",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "",
+    "savedAt": "2026-12-25T15:13:33.629Z"
+  },
+  {
+    "questionNo": "8",
+    "questionText": "वह सड़क जिस पर रिवर्स गियर में गाड़ी चलाना मना है…",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "एकतरफा सड़क",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "खड़ी ढलान वाली सड़क",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "खड़ी चढ़ाई वाली सड़क",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "एकतरफा सड़क",
+    "savedAt": "2026-12-26T03:38:53.152Z"
+  },
+  {
+    "questionNo": "9",
+    "questionText": "अपनी गाड़ी पार्क करने के बाद आपको...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "इंजन बंद करें और चाबी निकाल लें",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "इंजन बंद करें, चाबी निकालें और हैंड ब्रेक लगाएं",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "इंजन बंद करें, चाबी निकालें, हैंड ब्रेक लगाएं और गाड़ी को गियर में डालें।",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "इंजन बंद करें, चाबी निकालें, हैंड ब्रेक लगाएं और गाड़ी को गियर में डालें।",
+    "savedAt": "2026-12-24T13:18:21.737Z"
+  },
+  {
+    "questionNo": "9",
+    "questionText": "निजी वाहन की नंबर प्लेट का रंग क्या होता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "काले रंग की पृष्ठभूमि पर पीले रंग के अक्षर और संख्याएँ",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पीले रंग की पृष्ठभूमि पर काले अक्षर और संख्याएँ",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "सफेद पृष्ठभूमि पर काले अक्षर और संख्याएँ",
+        "selected": true
+      },
+      {
+        "slno": "4",
+        "text": "काले रंग की पृष्ठभूमि पर सफेद अक्षरों और संख्याओं के साथ 3।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "सफेद पृष्ठभूमि पर काले अक्षर और संख्याएँ",
+    "savedAt": "2026-12-25T14:29:12.761Z"
+  },
+  {
+    "questionNo": "9",
+    "questionText": "किन परिस्थितियों में अन्य वाहन चालकों को आपकी ओर हेडलाइट चमकाने की अनुमति होती है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "उनकी उपस्थिति के बारे में आपको चेतावनी देने के लिए",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "आपको चेतावनी दी जा रही है कि आगे खतरा है।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "आपको यह बताने के लिए कि वे आपके लिए रास्ता छोड़ रहे हैं",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "उनकी उपस्थिति के बारे में आपको चेतावनी देने के लिए",
+    "savedAt": "2026-12-25T14:34:59.185Z"
+  },
+  {
+    "questionNo": "9",
+    "questionText": "जिस सड़क पर आप जा रहे हैं, उसके बाईं ओर वाली सड़क पर मुड़ते समय, आपको चाहिए कि",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "बाएं मुड़ने का सिग्नल दिखाएं, बीच में गाड़ी ले जाएं और फिर बाएं मुड़ें।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "हॉर्न बजाएं और बाईं ओर मुड़ें",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "बाएं मुड़ने का सिग्नल दिखाएं, सड़क के बाईं ओर रहें और बाईं ओर मुड़ें।",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "बाएं मुड़ने का सिग्नल दिखाएं, सड़क के बाईं ओर रहें और बाईं ओर मुड़ें।",
+    "savedAt": "2026-12-25T15:13:48.173Z"
+  },
+  {
+    "questionNo": "9",
+    "questionText": "आप किस परिस्थिति में ओवरटेक करने से बचेंगे?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "एक मोड़ के बाद",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "एक वक्र पर",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "जब आगे का दृश्य स्पष्ट हो",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "एक वक्र पर",
+    "savedAt": "2026-12-25T15:18:16.150Z"
+  },
+  {
+    "questionNo": "9",
+    "questionText": "शहरों में मोटरसाइकिल की अधिकतम अनुमत गति...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "40 किमी/घंटा",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "30 किमी/घंटा",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "50 किमी/घंटा",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "40 किमी/घंटा",
+    "savedAt": "2026-12-26T03:39:06.951Z"
+  },
+  {
+    "questionNo": "10",
+    "questionText": "कोहरे वाली लैंप का उपयोग किया जाता है",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "रात के दौरान।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "जब कोहरा हो।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "जब सामने वाला वाहन मंद प्रकाश का उपयोग नहीं कर रहा हो",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "जब कोहरा हो।",
+    "savedAt": "2026-12-24T09:26:09.593Z"
+  },
+  {
+    "questionNo": "10",
+    "questionText": "जब आप रुकने के लिए ब्रेक लगाते हैं",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "तेजी से रुकने के लिए ब्रेक पैडल को बहुत जोर से दबाएं।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "ब्रेक लगाने से पहले अपने रियर व्यू मिरर में देख लें।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "ब्रेक लगाएं और फिर शीशे में देखें।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "ब्रेक लगाने से पहले अपने रियर व्यू मिरर में देख लें।",
+    "savedAt": "2026-12-25T14:44:15.938Z"
+  },
+  {
+    "questionNo": "10",
+    "questionText": "आपको अपना ड्राइविंग लाइसेंस कब साथ रखना चाहिए?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "केवल राष्ट्रीय राजमार्गों पर गाड़ी चलाते समय",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "ले जाने की आवश्यकता नहीं है",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "गाड़ी चलाते समय हमेशा",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "गाड़ी चलाते समय हमेशा",
+    "savedAt": "2026-12-24T13:18:33.625Z"
+  },
+  {
+    "questionNo": "10",
+    "questionText": "लाल बत्ती का टिमटिमाना मतलब...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "जब तक हरी बत्ती न जल जाए तब तक वाहन रोक दें।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "वाहन रोकें और यदि सुरक्षित हो तो आगे बढ़ें।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "गति कम करें और आगे बढ़ें।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "वाहन रोकें और यदि सुरक्षित हो तो आगे बढ़ें।",
+    "savedAt": "2026-12-25T14:29:22.296Z"
+  },
+  {
+    "questionNo": "10",
+    "questionText": "जब आपको स्कूल का ट्रैफिक साइन दिखे, तो आपको",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "वाहन रोकें, हॉर्न बजाएं और आगे बढ़ें।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "गति धीमी करें और सावधानी से आगे बढ़ें।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "लगातार हॉर्न बजाते हुए आगे बढ़ें",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "गति धीमी करें और सावधानी से आगे बढ़ें।",
+    "savedAt": "2026-12-25T15:14:00.357Z"
+  },
+  {
+    "questionNo": "10",
+    "questionText": "दोपहिया वाहनों को ओवरटेक करते समय आपको निम्नलिखित बातों का ध्यान रखना चाहिए:",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "सड़क पर उन्हें दबाकर अधिक जगह प्राप्त करें",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "उन्हें बहुत करीब से पार करें",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "जितनी जगह आप कार के लिए छोड़ते हैं, उतनी ही जगह छोड़ दें।",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "जितनी जगह आप कार के लिए छोड़ते हैं, उतनी ही जगह छोड़ दें।",
+    "savedAt": "2026-12-25T14:35:19.369Z"
+  },
+  {
+    "questionNo": "10",
+    "questionText": "मोटर वाहन चालक को वाहन चलाते समय",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "सड़क का दाहिना भाग",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "सड़क का बायां हिस्सा",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "सड़क का केंद्र",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "सड़क का बायां हिस्सा",
+    "savedAt": "2026-12-25T15:18:29.829Z"
+  },
+  {
+    "questionNo": "10",
+    "questionText": "फुटपाथ रहित सड़क पर पैदल यात्री",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "सड़क के बाईं ओर चलना चाहिए",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "सड़क के दाहिनी ओर चलना चाहिए",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "सड़क के दोनों ओर चल सकते हैं",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "सड़क के दाहिनी ओर चलना चाहिए",
+    "savedAt": "2026-12-26T03:39:19.279Z"
+  },
+  {
+    "questionNo": "11",
     "questionText": "तेज गति से गाड़ी चलाना...",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "यह एक ऐसा अपराध है जिसके परिणामस्वरूप ड्राइविंग लाइसेंस निलंबित या रद्द किया जा सकता है।", "selected": true },
-      { "slno": "2", "text": "यह एक ऐसा अपराध है जिसके लिए केवल जुर्माने की सजा दी जा सकती है।", "selected": false },
-      { "slno": "3", "text": "यह कोई अपराध नहीं है", "selected": false }
+      {
+        "slno": "1",
+        "text": "यह एक ऐसा अपराध है जिसके परिणामस्वरूप ड्राइविंग लाइसेंस निलंबित या रद्द किया जा सकता है।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "यह एक ऐसा अपराध है जिसके लिए केवल जुर्माने की सजा दी जा सकती है।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "यह कोई अपराध नहीं है",
+        "selected": false
+      }
     ],
     "selectedSlno": "1",
-    "selectedAnswer": "यह एक ऐसा अपराध है जिसके परिणामस्वरूप ड्राइविंग लाइसेंस निलंबित या रद्द किया जा सकता है।"
+    "selectedAnswer": "यह एक ऐसा अपराध है जिसके परिणामस्वरूप ड्राइविंग लाइसेंस निलंबित या रद्द किया जा सकता है।",
+    "savedAt": "2026-12-24T12:50:40.867Z"
   },
   {
-    "questionNo": "B12",
+    "questionNo": "11",
+    "questionText": "शिक्षार्थी लाइसेंस की वैधता",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "जब तक ड्राइविंग लाइसेंस प्राप्त नहीं हो जाता",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "शिक्षार्थी लाइसेंस जारी होने की तारीख से 6 महीने तक वैध।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "शिक्षार्थी लाइसेंस जारी होने की तारीख से 30 दिनों तक (2 दिन)",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "शिक्षार्थी लाइसेंस जारी होने की तिथि से 120 दिनों तक",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "शिक्षार्थी लाइसेंस जारी होने की तारीख से 6 महीने तक वैध।",
+    "savedAt": "2026-12-24T13:18:58.482Z"
+  },
+  {
+    "questionNo": "11",
+    "questionText": "गाड़ी चलाते समय आपकी कुल स्टॉपिंग दूरी काफी अधिक होगी।",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "बारिश में",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "कोहरे में",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "रात में",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "बारिश में",
+    "savedAt": "2026-12-25T14:35:42.714Z"
+  },
+  {
+    "questionNo": "11",
+    "questionText": "निम्नलिखित चिह्न दर्शाता है...",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "रेलवे स्टेशन के पास",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "लेवल क्रॉसिंग असुरक्षित",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "लेवल क्रॉसिंग पर सुरक्षाकर्मी तैनात हैं",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "लेवल क्रॉसिंग असुरक्षित",
+    "savedAt": "2026-12-25T14:44:38.866Z"
+  },
+  {
+    "questionNo": "11",
+    "questionText": "किसी वाहन को ओवरटेक करने से पहले यह सुनिश्चित कर लेना चाहिए कि...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पीछे से कोई वाहन नहीं आ रहा है",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "आगे का रास्ता साफ दिखाई दे रहा है और ओवरटेक करना सुरक्षित है।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "आगे वाली गाड़ी बाईं ओर मुड़ रही है।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "आगे का रास्ता साफ दिखाई दे रहा है और ओवरटेक करना सुरक्षित है।",
+    "savedAt": "2026-12-25T15:18:41.269Z"
+  },
+  {
+    "questionNo": "11",
+    "questionText": "क्या किसी श्रेणी के वाहन में ऑडियो-विजुअल उपकरण ले जाने की अनुमति है? यदि हां, तो किस श्रेणी के वाहन में?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "स्टेज गाड़ी",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "एआर को छोड़कर संविदा परिवहन",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "ई.आई.बी",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "एआर को छोड़कर संविदा परिवहन",
+    "savedAt": "2026-12-26T03:39:31.712Z"
+  },
+  {
+    "questionNo": "12",
     "questionText": "स्टॉप लाइन से क्या तात्पर्य है?",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "सड़क जंक्शन या पैदल यात्री क्रॉसिंग के पास सफेद या पीले रंग की 5 सेंटीमीटर चौड़ी एक रेखा खींची जानी चाहिए।", "selected": true },
-      { "slno": "2", "text": "सड़क के बीचोंबीच पीले रंग से खींची गई एक रेखा", "selected": false },
-      { "slno": "3", "text": "सड़क के बीचोंबीच एक टूटी हुई सफेद रेखा", "selected": false }
+      {
+        "slno": "1",
+        "text": "सड़क जंक्शन या पैदल यात्री क्रॉसिंग के पास सफेद या पीले रंग की 5 सेंटीमीटर चौड़ी एक रेखा खींची जानी चाहिए।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "सड़क के बीचोंबीच पीले रंग से खींची गई एक रेखा",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "सड़क के बीचोंबीच एक टूटी हुई सफेद रेखा",
+        "selected": false
+      }
     ],
     "selectedSlno": "1",
-    "selectedAnswer": "सड़क जंक्शन या पैदल यात्री क्रॉसिंग के पास सफेद या पीले रंग की 5 सेंटीमीटर चौड़ी एक रेखा खींची जानी चाहिए।"
+    "selectedAnswer": "सड़क जंक्शन या पैदल यात्री क्रॉसिंग के पास सफेद या पीले रंग की 5 सेंटीमीटर चौड़ी एक रेखा खींची जानी चाहिए।",
+    "savedAt": "2026-12-24T12:50:53.179Z"
   },
   {
-    "questionNo": "B14",
+    "questionNo": "12",
+    "questionText": "ढलान वाली सड़कों पर गाड़ी चलाते समय आपको...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पहाड़ी से नीचे आने वाले वाहनों को प्राथमिकता दें।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पहाड़ी पर चढ़ने वाले वाहनों को प्राथमिकता दें।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "भारी माल ढोने वाले वाहनों को प्राथमिकता दें",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "पहाड़ी पर चढ़ने वाले वाहनों को प्राथमिकता दें।",
+    "savedAt": "2026-12-25T14:29:47.169Z"
+  },
+  {
+    "questionNo": "12",
+    "questionText": "जहां सड़क पर लगातार पीली रेखा खींची गई हो, वहां वाहन को…",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पीली रेखा को न छुएं और न ही पार करें।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "केवल पीली रेखा के दाईं ओर से ही ओवरटेक करने की अनुमति है।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "आगे चल रहे वाहन को ओवरटेक करते समय ही लाइन पार करें।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "पीली रेखा को न छुएं और न ही पार करें।",
+    "savedAt": "2026-12-25T14:44:57.674Z"
+  },
+  {
+    "questionNo": "12",
+    "questionText": "किसी राज्य में जारी किया गया मोटर वाहन लाइसेंस वैध होता है।",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पूरे भारत में",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "दुनिया भर में",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "केवल जारीकर्ता राज्य में",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "केवल उस विशेष क्षेत्र में",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "पूरे भारत में",
+    "savedAt": "2026-12-25T15:18:50.421Z"
+  },
+  {
+    "questionNo": "12",
+    "questionText": "जब आपका वाहन ओवरटेक किया जा रहा हो, तो आपको चाहिए कि",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "अपनी गाड़ी रोकें और दूसरी गाड़ी को आगे निकलने दें।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "अपने वाहन की गति बढ़ाएँ",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "दूसरे वाहन को ओवरटेक करने से न रोकें",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "दूसरे वाहन को ओवरटेक करने से न रोकें",
+    "savedAt": "2026-12-26T03:39:44.448Z"
+  },
+  {
+    "questionNo": "13",
+    "questionText": "जब स्कूल बसें विद्यार्थियों को लेने या छोड़ने के लिए रुकती हैं...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "हॉर्न बजाओ और आगे बढ़ो",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "धीरे और सावधानी से आगे बढ़ें क्योंकि छात्रों के अचानक सड़क पार करने की संभावना है।",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "किसी विशेष देखभाल की आवश्यकता नहीं है",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "धीरे और सावधानी से आगे बढ़ें क्योंकि छात्रों के अचानक सड़क पार करने की संभावना है।",
+    "savedAt": "2026-12-25T14:30:00.544Z"
+  },
+  {
+    "questionNo": "13",
+    "questionText": "यू-टर्न लेते समय सिग्नल",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "बाएं मोड़ का संकेत",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "दाएं मुड़ें संकेत",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "धीमा होने का संकेत",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "दाएं मुड़ें संकेत",
+    "savedAt": "2026-12-25T15:18:57.333Z"
+  },
+  {
+    "questionNo": "13",
+    "questionText": "आगे चल रहे वाहन के चालक ने ओवरटेक करने का संकेत नहीं दिया है...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "हम आगे निकल सकते हैं",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "हम आगे नहीं निकल पाएंगे",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "हम हॉर्न बजाने को पीछे छोड़ सकते हैं",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "हम आगे नहीं निकल पाएंगे",
+    "savedAt": "2026-12-25T14:45:13.074Z"
+  },
+  {
+    "questionNo": "13",
+    "questionText": "ट्रैक्टर चालक को निम्नलिखित सामग्री नहीं ले जानी चाहिए…",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "चालक के अलावा कोई भी व्यक्ति।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "चालक के अलावा तीन से अधिक व्यक्ति।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "चालक सहित दो से अधिक व्यक्ति।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "चालक के अलावा कोई भी व्यक्ति।",
+    "savedAt": "2026-12-25T14:36:17.297Z"
+  },
+  {
+    "questionNo": "13",
+    "questionText": "वाहन को खतरनाक स्थिति में छोड़ने से संबंधित प्रावधान इस अनुभाग में है।",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "मोटर वाहन अधिनियम की धारा 123",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "मोटर वाहन अधिनियम की धारा 122",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "मोटर वाहन अधिनियम की धारा 125",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "मोटर वाहन अधिनियम की धारा 122",
+    "savedAt": "2026-12-26T03:39:58.632Z"
+  },
+  {
+    "questionNo": "14",
     "questionText": "निजी वाहन के रिकॉर्ड",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "पंजीकरण प्रमाण पत्र, जी.सी.आर., बीमा प्रमाण पत्र", "selected": false },
-      { "slno": "2", "text": "पंजीकरण प्रमाण पत्र, बीमा प्रमाण पत्र, टैक्स टोकन, ड्राइविंग लाइसेंस", "selected": true },
-      { "slno": "3", "text": "पंजीकरण प्रमाण पत्र, परमिट, यात्रा पत्रक", "selected": false },
-      { "slno": "4", "text": "उपरोक्त में से कोई नहीं", "selected": false }
+      {
+        "slno": "1",
+        "text": "पंजीकरण प्रमाण पत्र, जी.सी.आर., बीमा प्रमाण पत्र",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पंजीकरण प्रमाण पत्र, बीमा प्रमाण पत्र, टैक्स टोकन, ड्राइविंग लाइसेंस",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "पंजीकरण प्रमाण पत्र, परमिट, यात्रा पत्रक",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "उपरोक्त में से कोई नहीं",
+        "selected": false
+      }
     ],
     "selectedSlno": "2",
-    "selectedAnswer": "पंजीकरण प्रमाण पत्र, बीमा प्रमाण पत्र, टैक्स टोकन, ड्राइविंग लाइसेंस"
+    "selectedAnswer": "पंजीकरण प्रमाण पत्र, बीमा प्रमाण पत्र, टैक्स टोकन, ड्राइविंग लाइसेंस",
+    "savedAt": "2026-12-24T12:51:19.275Z"
   },
   {
-    "questionNo": "B15",
+    "questionNo": "14",
+    "questionText": "आप पकड़ सकते हैं",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "अधिकतम 3 लाइसेंस",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "केवल एक लाइसेंस",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "कितने भी लाइसेंस हों, लेकिन प्रत्येक लाइसेंस केवल एक ही प्रकार के वाहन को चलाने की अनुमति देता है।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "केवल एक लाइसेंस",
+    "savedAt": "2026-12-24T13:19:48.289Z"
+  },
+  {
+    "questionNo": "14",
+    "questionText": "किसी भी मोटर वाहन के चालक को हॉर्न नहीं बजाना चाहिए",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "राजमार्ग",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "प्राधिकरण की अधिसूचना द्वारा निषिद्ध क्षेत्र",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "ग्रामीण सड़कें",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "प्राधिकरण की अधिसूचना द्वारा निषिद्ध क्षेत्र",
+    "savedAt": "2026-12-25T14:30:13.584Z"
+  },
+  {
+    "questionNo": "14",
+    "questionText": "शिक्षण संस्थान के पास ऑटो रिक्शा की अधिकतम अनुमत गति सीमा...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "35 किमी/घंटा",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "25 किमी/घंटा",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "20 किमी/घंटा",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "25 किमी/घंटा",
+    "savedAt": "2026-12-25T14:36:32.337Z"
+  },
+  {
+    "questionNo": "14",
+    "questionText": "जब कोई वाहन रात के समय सड़क के किनारे खड़ा होता है",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "वाहन को लॉक कर देना चाहिए",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "ऐसे वाहन को चलाने का लाइसेंस रखने वाला व्यक्ति ही चालक की सीट पर होना चाहिए।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "पार्क की बत्ती जलती रहेगी",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "पार्क की बत्ती जलती रहेगी",
+    "savedAt": "2026-12-25T14:45:26.434Z"
+  },
+  {
+    "questionNo": "14",
+    "questionText": "पैदल यात्री क्रॉसिंग के पास, जब पैदल यात्री सड़क पार करने के लिए इंतजार कर रहे हों, तो आपको...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "हॉर्न बजाओ और आगे बढ़ो",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "गति धीमी करें, हॉर्न बजाएं और आगे निकल जाएं।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "वाहन रोकें और पैदल यात्रियों के सड़क पार करने तक प्रतीक्षा करें, फिर आगे बढ़ें।",
+        "selected": true
+      },
+      {
+        "slno": "4",
+        "text": "उपरोक्त में से कोई नहीं।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "वाहन रोकें और पैदल यात्रियों के सड़क पार करने तक प्रतीक्षा करें, फिर आगे बढ़ें।",
+    "savedAt": "2026-12-25T15:19:10.678Z"
+  },
+  {
+    "questionNo": "14",
+    "questionText": "यह संकेत दर्शाता है…",
+    "questionImage": "data:image/png;base64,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",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पीछे से आ रहे वाहन को रोकने का अनुरोध",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पीछे से वाहन को ओवरटेक करने का अनुरोध",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "आगे से वाहन रोकने का अनुरोध",
+        "selected": false
+      },
+      {
+        "slno": "4",
+        "text": "दाईं ओर से आने वाले वाहनों को रोकने के लिए",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "पीछे से वाहन को ओवरटेक करने का अनुरोध",
+    "savedAt": "2026-12-26T03:40:13.432Z"
+  },
+  {
+    "questionNo": "15",
+    "questionText": "निम्नलिखित में से कौन सा प्रत्येक वाहन के लिए कानूनी आवश्यकता है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "प्राथमिक चिकित्सा बॉक्स",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "अतिरिक्त व्हील",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "ऑडियो सिस्टम",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "प्राथमिक चिकित्सा बॉक्स",
+    "savedAt": "2026-12-24T13:20:07.241Z"
+  },
+  {
+    "questionNo": "15",
+    "questionText": "चौराहे पर पीली बत्ती जलने पर, सामने से आ रहे वाहन के चालक को चाहिए कि…",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "सुरक्षा सुनिश्चित करें और गाड़ी लेकर चले जाएं।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "रुकने के लिए गति धीमी करें",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "हॉर्न बजाओ और आगे बढ़ो",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "रुकने के लिए गति धीमी करें",
+    "savedAt": "2026-12-25T14:45:40.858Z"
+  },
+  {
+    "questionNo": "15",
+    "questionText": "गोल चक्कर पर",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "प्रवेश करने वाले यातायात को प्राथमिकता प्राप्त है।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "मौजूदा यातायात को मार्ग का अधिकार है",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "गोलचक्कर पर यातायात को प्राथमिकता दी जाती है।",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "गोलचक्कर पर यातायात को प्राथमिकता दी जाती है।",
+    "savedAt": "2026-12-25T18:28:06.220Z"
+  },
+  {
+    "questionNo": "15",
     "questionText": "जब कोई वाहन किसी दुर्घटना में शामिल होता है जिससे किसी व्यक्ति को चोट लगती है",
     "questionImage": "",
     "options": [
-      { "slno": "1", "text": "वाहन को नजदीकी पुलिस स्टेशन ले जाकर दुर्घटना की सूचना दें।", "selected": false },
-      { "slno": "2", "text": "वाहन रोकें और पुलिस स्टेशन में सूचना दें।", "selected": false },
-      { "slno": "3", "text": "घायलों को चिकित्सा सहायता दिलाने के लिए सभी आवश्यक कदम उठाएं और 24 घंटे के भीतर निकटतम पुलिस स्टेशन में सूचना दें।", "selected": true }
+      {
+        "slno": "1",
+        "text": "वाहन को नजदीकी पुलिस स्टेशन ले जाकर दुर्घटना की सूचना दें।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "वाहन रोकें और पुलिस स्टेशन में सूचना दें।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "घायलों को चिकित्सा सहायता दिलाने के लिए सभी आवश्यक कदम उठाएं और 24 घंटे के भीतर निकटतम पुलिस स्टेशन में सूचना दें।",
+        "selected": true
+      }
     ],
     "selectedSlno": "3",
-    "selectedAnswer": "घायलों को चिकित्सा सहायता दिलाने के लिए सभी आवश्यक कदम उठाएं और 24 घंटे के भीतर निकटतम पुलिस स्टेशन में सूचना दें।"
+    "selectedAnswer": "घायलों को चिकित्सा सहायता दिलाने के लिए सभी आवश्यक कदम उठाएं और 24 घंटे के भीतर निकटतम पुलिस स्टेशन में सूचना दें।",
+    "savedAt": "2026-12-24T12:51:37.451Z"
+  },
+  {
+    "questionNo": "15",
+    "questionText": "अस्पताल के प्रवेश द्वार के सामने वाहन खड़ा करना",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "उचित",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "अनुचित",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "यदि पार्किंग निषेध का चिन्ह उपलब्ध नहीं है तो यह उचित है।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "अनुचित",
+    "savedAt": "2026-12-25T14:55:57.644Z"
+  },
+  {
+    "questionNo": "15",
+    "questionText": "जब कोई वाहन दुर्घटना में शामिल होता है...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "24 घंटे के भीतर निकटतम पुलिस स्टेशन में सूचना दें।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "उन्हें 12 घंटे के भीतर निकटतम पुलिस स्टेशन में सूचना देनी होगी।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "48 घंटों के भीतर निकटतम पुलिस स्टेशन में सूचना देनी होगी।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "24 घंटे के भीतर निकटतम पुलिस स्टेशन में सूचना दें।",
+    "savedAt": "2026-12-25T14:30:29.680Z"
+  },
+  {
+    "questionNo": "15",
+    "questionText": "एक टैक्सी चालक ने कम दूरी होने के कारण यात्रा के प्रस्ताव को अस्वीकार कर दिया...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "इससे ड्राइविंग लाइसेंस निलंबित/रद्द किया जा सकता है।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "केवल जुर्माना ही आकर्षित होता है",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "इनमे से कोई भी नहीं",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "इससे ड्राइविंग लाइसेंस निलंबित/रद्द किया जा सकता है।",
+    "savedAt": "2026-12-25T14:36:48.601Z"
+  },
+  {
+    "questionNo": "15",
+    "questionText": "आप एक संकरे पुल के पास पहुँच रहे हैं, दूसरी ओर से एक और वाहन पुल पर प्रवेश करने वाला है, आपको सतर्क रहना चाहिए।",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "गति बढ़ाएं और पुल को यथासंभव शीघ्रता से पार करने का प्रयास करें।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "हेडलाइट चालू करो और पुल पार करो",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "दूसरे वाहन के पुल पार करने तक प्रतीक्षा करें और फिर आगे बढ़ें।",
+        "selected": true
+      },
+      {
+        "slno": "4",
+        "text": "#VALUE!",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "दूसरे वाहन के पुल पार करने तक प्रतीक्षा करें और फिर आगे बढ़ें।",
+    "savedAt": "2026-12-25T15:19:25.904Z"
+  },
+  {
+    "questionNo": "15",
+    "questionText": "निजी कार में ऑलिव ग्रीन रंग करना",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "अनुमति नहीं है",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "अनुमति दी गई",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "विशेष अनुमति आवश्यक है",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "अनुमति नहीं है",
+    "savedAt": "2026-12-26T03:40:29.048Z"
+  },
+  {
+    "questionNo": "16",
+    "questionText": "एक तरफा सड़क पर",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "पार्किंग निषिद्ध है",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "ओवरटेकिंग निषिद्ध है",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "रिवर्स गियर में गाड़ी नहीं चलानी चाहिए",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "रिवर्स गियर में गाड़ी नहीं चलानी चाहिए",
+    "savedAt": "2026-12-25T14:37:07.185Z"
+  },
+  {
+    "questionNo": "16",
+    "questionText": "घाट सड़कों पर मोटरसाइकिल की अधिकतम अनुमेय गति...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "30 किमी/घंटा",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "35 किमी/घंटा",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "40 किमी/घंटा",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "40 किमी/घंटा",
+    "savedAt": "2026-12-25T14:45:53.530Z"
+  },
+  {
+    "questionNo": "17",
+    "questionText": "मालवाहक गाड़ियों में अतिरिक्त भार ढोना...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "कानूनी तौर पर दंडनीय नहीं",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "केवल जुर्माना ही लागू होता है।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "इससे ड्राइविंग लाइसेंस निलंबित या रद्द हो सकता है।",
+        "selected": true
+      }
+    ],
+    "selectedSlno": "3",
+    "selectedAnswer": "इससे ड्राइविंग लाइसेंस निलंबित या रद्द हो सकता है।",
+    "savedAt": "2026-12-25T14:37:13.873Z"
+  },
+  {
+    "questionNo": "17",
+    "questionText": "\"टेल-गेटिंग\" क्या है?",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "किसी वाहन के बहुत करीब खतरनाक तरीके से गाड़ी चलाना",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "आगे चल रहे वाहन से सुरक्षित दूरी बनाए रखते हुए गति को आनुपातिक रूप से नियंत्रित करें।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "आगे चल रहे वाहन से कम से कम 7 मीटर की दूरी बनाए रखें।",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "किसी वाहन के बहुत करीब खतरनाक तरीके से गाड़ी चलाना",
+    "savedAt": "2026-12-25T14:46:14.346Z"
+  },
+  {
+    "questionNo": "18",
+    "questionText": "आप बाईं ओर से किसी वाहन को ओवरटेक कर सकते हैं यदि...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "उस वाहन का चालक दाहिनी ओर मुड़ने का संकेत देता है और सड़क के बीचोंबीच चला जाता है।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "बाईं ओर पर्याप्त जगह है",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "वह वाहन धीरे-धीरे चलता है",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "उस वाहन का चालक दाहिनी ओर मुड़ने का संकेत देता है और सड़क के बीचोंबीच चला जाता है।",
+    "savedAt": "2026-12-25T14:37:26.907Z"
+  },
+  {
+    "questionNo": "18",
+    "questionText": "ज़ेबरा लाइनें इसके लिए होती हैं...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "वाहन रोकना।",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "पैदल यात्री पार कर रहे हैं",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "वाहन को प्राथमिकता देने के लिए",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "पैदल यात्री पार कर रहे हैं",
+    "savedAt": "2026-12-25T14:46:27.266Z"
+  },
+  {
+    "questionNo": "19",
+    "questionText": "किसी अन्य वाहन को खींचने वाले वाहन के लिए अनुमत अधिकतम गति...",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "20 किमी/घंटा",
+        "selected": false
+      },
+      {
+        "slno": "2",
+        "text": "24 किमी/घंटा",
+        "selected": true
+      },
+      {
+        "slno": "3",
+        "text": "32 किमी/घंटा",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "2",
+    "selectedAnswer": "24 किमी/घंटा",
+    "savedAt": "2026-12-25T14:46:40.770Z"
+  },
+  {
+    "questionNo": "20",
+    "questionText": "यदि शराब पीकर वाहन चलाते हुए पकड़ा जाता है, तो चालक को निम्नलिखित दंड का सामना करना पड़ सकता है…",
+    "questionImage": "",
+    "options": [
+      {
+        "slno": "1",
+        "text": "छह महीने तक का कारावास या 2000 रुपये का जुर्माना या दोनों हो सकते हैं।",
+        "selected": true
+      },
+      {
+        "slno": "2",
+        "text": "एक वर्ष तक का कारावास या 4000 रुपये तक का जुर्माना या दोनों हो सकते हैं।",
+        "selected": false
+      },
+      {
+        "slno": "3",
+        "text": "2 वर्ष का कठोर कारावास",
+        "selected": false
+      }
+    ],
+    "selectedSlno": "1",
+    "selectedAnswer": "छह महीने तक का कारावास या 2000 रुपये का जुर्माना या दोनों हो सकते हैं।",
+    "savedAt": "2026-12-25T14:46:54.210Z"
   }
 ]
